@@ -44,7 +44,7 @@ The application requests an email address and generates a password reset token.
 
 ### Evidence
 
-![Reset Password Form](./screenshot/Task%204%20-%20Weak%20Password%20Reset/01-reset-password-page.png)
+![Reset Password Form](./screenshot/01-reset-password-page.png)
 
 ---
 
