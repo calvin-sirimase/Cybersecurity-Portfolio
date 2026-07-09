@@ -357,23 +357,4 @@ This reinforces a core penetration testing principle:
 > Medium-risk vulnerabilities frequently become Critical when combined.
 
 ```
-
----
-
-## 📁 Screenshot yang saya sarankan
-
-Supaya konsisten dengan dokumentasi sebelumnya, gunakan struktur berikut:
-
 ```
-Task 4 - Weak Password Reset/
-
-01-reset-password-page.png
-02-own-reset-token.png
-03-admin-reset-token.png
-04-reset-admin-password.png
-05-admin-login.png
-06-admin-dashboard.png
-07-admin-panel.png
-```
-
-Saya juga menyarankan setelah Task 5 (Admin Panel Access), Task 6 (Remote Code Execution), dan Task 7 (Attack Chain) selesai, kita membuat satu dokumen penutup **`07-Final-Pentest-Report.md`** yang menyajikan seluruh engagement dalam format laporan penetration test profesional, bukan sekadar write-up per task. Dokumen seperti itu akan menjadi salah satu bagian terkuat di portofolio GitHub kamu.
