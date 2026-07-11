@@ -6,7 +6,7 @@
 
 <img src="https://img.shields.io/badge/Module-Penetration%20Testing%20Foundations-blue?style=for-the-badge">
 
-<img src="https://img.shields.io/badge/Progress-1%2F6%20Modules%20Completed-yellow?style=for-the-badge">
+<img src="https://img.shields.io/badge/Progress-1%2F6%20Modules%20In%20Progress-yellow?style=for-the-badge">
 
 </p>
 
@@ -14,24 +14,20 @@
 
 # 📖 Overview
 
-The **Penetration Testing Foundations** module introduces the methodology, workflow, and practical techniques used during professional penetration testing engagements.
+This repository documents my hands-on work while completing the **Penetration Testing Foundations** module from the **TryHackMe Jr Penetration Tester** learning path.
 
-This repository contains my hands-on documentation, screenshots, findings, and write-ups while completing the **TryHackMe Jr Penetration Tester** learning path.
-
-The goal is not only to solve the labs but also to practice writing professional penetration testing documentation similar to real-world assessment reports.
+Each phase contains practical exploitation steps, screenshots, findings, and concise technical documentation following a professional penetration testing workflow.
 
 ---
 
 # 🎯 Learning Objectives
 
-After completing this section, I will be able to:
-
 - Understand the penetration testing lifecycle
 - Perform reconnaissance and enumeration
-- Discover and validate vulnerabilities
-- Chain multiple vulnerabilities together
-- Understand attacker methodology
-- Produce professional penetration testing documentation
+- Identify and validate web vulnerabilities
+- Exploit common web application weaknesses
+- Chain multiple vulnerabilities into full compromise
+- Produce clear and professional technical documentation
 
 ---
 
@@ -39,26 +35,26 @@ After completing this section, I will be able to:
 
 | Status | Module | Description |
 |:------:|---------|-------------|
-| ✅ | Guided Pentest: Web | Learn web application penetration testing from reconnaissance to full server compromise. |
-| ⏳ | Guided Pentest: Infrastructure | Follow a real-world infrastructure penetration test. |
-| ⏳ | Dive Into Pentesting | Learn ethics, methodology, and engagement process. |
-| ⏳ | Cyber Kill Chain | Study the Lockheed Martin Cyber Kill Chain model. |
-| ⏳ | Penetration Testing Frameworks | Learn common penetration testing methodologies. |
-| ⏳ | Topic Rewind Recap | Review all concepts learned in this section. |
+| 🚧 | Guided Pentest: Web | Complete web application penetration testing engagement. |
+| ⏳ | Guided Pentest: Infrastructure | Infrastructure penetration testing walkthrough. |
+| ⏳ | Dive Into Pentesting | Methodology and engagement lifecycle. |
+| ⏳ | Cyber Kill Chain | Lockheed Martin Cyber Kill Chain. |
+| ⏳ | Penetration Testing Frameworks | Industry pentesting methodologies. |
+| ⏳ | Topic Rewind Recap | Module review and recap. |
 
 ---
 
-# 🗺 Guided Pentest: Web Progress
+# 🌐 Guided Pentest: Web Progress
 
 | Status | Phase | Documentation |
 |:------:|---------|---------------|
-| ✅ | Introduction | Completed |
+| ✅ | Introduction | Included in room |
 | ✅ | Reconnaissance & Enumeration | `01-Reconnaissance-and-Enumeration.md` |
 | ✅ | Insecure Direct Object Reference (IDOR) | `02-Task-3-Insecure-Direct-Object-Reference-IDOR.md` |
-| ⏳ | Weak Password Reset | Coming Soon |
-| ⏳ | Admin Panel Access | Coming Soon |
-| ⏳ | Remote Code Execution | Coming Soon |
-| ⏳ | Attack Chain | Coming Soon |
+| ✅ | Weak Password Reset | `03-Weak-Password-Reset.md` |
+| ✅ | Admin Panel Access | `04-Admin-Panel-Access.md` |
+| ✅ | Remote Code Execution | `05-Remote-Code-Execution.md` |
+| 🚧 | Attack Chain | In Progress |
 | ⏳ | Conclusion | Pending |
 
 ---
@@ -67,7 +63,7 @@ After completing this section, I will be able to:
 
 | Module | Status |
 |---------|--------|
-| Guided Pentest: Web | ✅ Completed (Tasks 1–3) |
+| Guided Pentest: Web | 🚧 In Progress (Task 1–6 Completed) |
 | Guided Pentest: Infrastructure | ⏳ Not Started |
 | Dive Into Pentesting | ⏳ Not Started |
 | Cyber Kill Chain | ⏳ Not Started |
@@ -85,63 +81,99 @@ Penetration-Testing-Foundations
 │
 ├── 01-Reconnaissance-and-Enumeration.md
 ├── 02-Task-3-Insecure-Direct-Object-Reference-IDOR.md
+├── 03-Weak-Password-Reset.md
+├── 04-Admin-Panel-Access.md
+├── 05-Remote-Code-Execution.md
+├── 06-The-Attack-Chain.md          (Coming Soon)
+├── Final-Pentest-Report.md         (Coming Soon)
 │
-├── screenshot/
-│     ├── 01. Reconnaissance and Enumeration/
-│     └── Task 3 - Insecure Direct Object Reference (IDOR)/
-│
-└── Final-Pentest-Report.md (Coming Soon)
+└── images/
+      ├── Reconnaissance/
+      ├── IDOR/
+      ├── Weak Password Reset/
+      ├── Admin Panel Access/
+      └── Remote Code Execution/
 ```
 
 ---
 
 # 🛠 Skills Practiced
 
-### Reconnaissance
+## Reconnaissance
 
-- Network Discovery
-- Service Enumeration
+- Information Gathering
+- Directory Enumeration
 - Technology Fingerprinting
 - HTTP Enumeration
 
-### Web Enumeration
-
-- Directory Enumeration
-- Application Mapping
-- API Enumeration
-- Cookie Analysis
-- HTTP Header Analysis
-- Developer Tools Inspection
-
-### Web Security Testing
+## Web Security Testing
 
 - Authentication Testing
-- Session Analysis
-- IDOR Discovery
 - Access Control Testing
+- IDOR Discovery
+- Password Reset Testing
+- File Upload Testing
+- Remote Code Execution
 
-### Reporting
+## Exploitation
+
+- IDOR
+- Weak Password Reset
+- Authentication Bypass
+- File Upload Bypass
+- PHP Web Shell
+- Reverse Shell
+- Sensitive File Disclosure
+
+## Reporting
 
 - Evidence Collection
 - Vulnerability Documentation
-- Risk Assessment
+- Attack Chain Analysis
 - Professional Write-up
 
 ---
 
 # 📄 Deliverables
 
-This repository will contain:
-
 | Deliverable | Status |
 |-------------|--------|
 | Reconnaissance Write-up | ✅ |
 | IDOR Write-up | ✅ |
-| Weak Password Reset Write-up | ⏳ |
-| Admin Panel Access Write-up | ⏳ |
-| Remote Code Execution Write-up | ⏳ |
-| Final Attack Chain Report | ⏳ |
+| Weak Password Reset Write-up | ✅ |
+| Admin Panel Access Write-up | ✅ |
+| Remote Code Execution Write-up | ✅ |
+| Attack Chain Write-up | 🚧 |
 | Professional Penetration Test Report | ⏳ |
+
+---
+
+# 🔗 Vulnerability Chain
+
+```text
+Reconnaissance
+      │
+      ▼
+IDOR
+      │
+      ▼
+Weak Password Reset
+      │
+      ▼
+Administrator Access
+      │
+      ▼
+Insecure File Upload
+      │
+      ▼
+Remote Code Execution
+      │
+      ▼
+Reverse Shell
+      │
+      ▼
+Read Flag
+```
 
 ---
 
@@ -158,16 +190,16 @@ No testing was performed against unauthorized systems.
 ```text
 Penetration Testing Foundations
 
-████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 17%
+█████████████████████████████████░░░░░░░░░░ 64%
 
-✔ Guided Pentest: Web
+🚧 Guided Pentest: Web
     ✔ Introduction
     ✔ Reconnaissance & Enumeration
     ✔ IDOR
-    ○ Weak Password Reset
-    ○ Admin Panel Access
-    ○ Remote Code Execution
-    ○ Attack Chain
+    ✔ Weak Password Reset
+    ✔ Admin Panel Access
+    ✔ Remote Code Execution
+    ◐ Attack Chain
     ○ Conclusion
 
 ○ Guided Pentest: Infrastructure
@@ -187,8 +219,8 @@ Penetration Testing Foundations
 
 ### 📚 TryHackMe Jr Penetration Tester Learning Path
 
-**Learning • Practice • Document • Improve**
+**Learn • Practice • Exploit • Document • Improve**
 
-⭐ Repository updated after completing each module.
+⭐ Repository updated after completing each phase.
 
 </p>
