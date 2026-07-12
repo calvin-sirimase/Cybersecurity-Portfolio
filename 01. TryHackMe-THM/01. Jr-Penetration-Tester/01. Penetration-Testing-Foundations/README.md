@@ -54,8 +54,8 @@ Each phase contains practical exploitation steps, screenshots, findings, and con
 | ✅ | Weak Password Reset | `03-Weak-Password-Reset.md` |
 | ✅ | Admin Panel Access | `04-Admin-Panel-Access.md` |
 | ✅ | Remote Code Execution | `05-Remote-Code-Execution.md` |
-| 🚧 | Attack Chain | In Progress |
-| ⏳ | Conclusion | Pending |
+| ✅ | Attack Chain | In Progress |
+| ✅ | Conclusion | Pending |
 
 ---
 
@@ -143,7 +143,7 @@ Penetration-Testing-Foundations
 | Weak Password Reset Write-up | ✅ |
 | Admin Panel Access Write-up | ✅ |
 | Remote Code Execution Write-up | ✅ |
-| Attack Chain Write-up | 🚧 |
+| Attack Chain Write-up | ✅ |
 | Professional Penetration Test Report | ⏳ |
 
 ---
