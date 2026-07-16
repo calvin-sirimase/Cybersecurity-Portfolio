@@ -6,7 +6,7 @@
 
 <img src="https://img.shields.io/badge/Module-Penetration%20Testing%20Foundations-blue?style=for-the-badge">
 
-<img src="https://img.shields.io/badge/Progress-1%2F6%20Modules%20In%20Progress-yellow?style=for-the-badge">
+<img src="https://img.shields.io/badge/Progress-2%2F6%20Modules%20Completed-brightgreen?style=for-the-badge">
 
 </p>
 
@@ -16,7 +16,7 @@
 
 This repository documents my hands-on work while completing the **Penetration Testing Foundations** module from the **TryHackMe Jr Penetration Tester** learning path.
 
-Each phase contains practical exploitation steps, screenshots, findings, and concise technical documentation following a professional penetration testing workflow.
+Each room is documented as a mini penetration test engagement, including reconnaissance, vulnerability analysis, exploitation, privilege escalation, reporting, screenshots, and technical notes.
 
 ---
 
@@ -24,10 +24,11 @@ Each phase contains practical exploitation steps, screenshots, findings, and con
 
 - Understand the penetration testing lifecycle
 - Perform reconnaissance and enumeration
-- Identify and validate web vulnerabilities
-- Exploit common web application weaknesses
-- Chain multiple vulnerabilities into full compromise
-- Produce clear and professional technical documentation
+- Identify and validate vulnerabilities
+- Exploit common web and infrastructure weaknesses
+- Gain initial access and establish footholds
+- Perform privilege escalation
+- Produce professional penetration testing documentation
 
 ---
 
@@ -35,27 +36,38 @@ Each phase contains practical exploitation steps, screenshots, findings, and con
 
 | Status | Module | Description |
 |:------:|---------|-------------|
-| 🚧 | Guided Pentest: Web | Complete web application penetration testing engagement. |
-| ⏳ | Guided Pentest: Infrastructure | Infrastructure penetration testing walkthrough. |
-| ⏳ | Dive Into Pentesting | Methodology and engagement lifecycle. |
-| ⏳ | Cyber Kill Chain | Lockheed Martin Cyber Kill Chain. |
-| ⏳ | Penetration Testing Frameworks | Industry pentesting methodologies. |
+| ✅ | Guided Pentest: Web | Complete web application penetration testing engagement. |
+| ✅ | Guided Pentest: Infrastructure | Infrastructure penetration testing engagement from enumeration to reporting. |
+| 🔒 | Dive Into Pentesting | Premium Room |
+| ⏳ | Cyber Kill Chain | Lockheed Martin Cyber Kill Chain methodology. |
+| ⏳ | Penetration Testing Frameworks | Industry-standard penetration testing methodologies. |
 | ⏳ | Topic Rewind Recap | Module review and recap. |
 
 ---
 
-# 🌐 Guided Pentest: Web Progress
+# 🌐 Guided Pentest: Web
 
 | Status | Phase | Documentation |
 |:------:|---------|---------------|
-| ✅ | Introduction | Included in room |
 | ✅ | Reconnaissance & Enumeration | `01-Reconnaissance-and-Enumeration.md` |
-| ✅ | Insecure Direct Object Reference (IDOR) | `02-Task-3-Insecure-Direct-Object-Reference-IDOR.md` |
+| ✅ | IDOR | `02-Task-3-Insecure-Direct-Object-Reference-IDOR.md` |
 | ✅ | Weak Password Reset | `03-Weak-Password-Reset.md` |
 | ✅ | Admin Panel Access | `04-Admin-Panel-Access.md` |
 | ✅ | Remote Code Execution | `05-Remote-Code-Execution.md` |
-| ✅ | Attack Chain | In Progress |
-| ✅ | Conclusion | Pending |
+| ✅ | Attack Chain | Included |
+| ✅ | Conclusion | Completed |
+
+---
+
+# 🖥️ Guided Pentest: Infrastructure
+
+| Status | Phase | Documentation |
+|:------:|---------|---------------|
+| ✅ | Enumeration | `Guided-Pentest-Infrastructure/Enumeration.md` |
+| ✅ | Vulnerability Analysis | `Guided-Pentest-Infrastructure/Vulnerability-Analysis.md` |
+| ✅ | Initial Access | `Guided-Pentest-Infrastructure/Initial-Access.md` |
+| ✅ | Post Exploitation | `Guided-Pentest-Infrastructure/Post-Exploitation.md` |
+| ✅ | Reporting | `Guided-Pentest-Infrastructure/Reporting.md` |
 
 ---
 
@@ -63,12 +75,12 @@ Each phase contains practical exploitation steps, screenshots, findings, and con
 
 | Module | Status |
 |---------|--------|
-| Guided Pentest: Web | 🚧 In Progress (Task 1–6 Completed) |
-| Guided Pentest: Infrastructure | ⏳ Not Started |
-| Dive Into Pentesting | ⏳ Not Started |
-| Cyber Kill Chain | ⏳ Not Started |
-| Penetration Testing Frameworks | ⏳ Not Started |
-| Topic Rewind Recap | ⏳ Not Started |
+| Guided Pentest: Web | ✅ Completed |
+| Guided Pentest: Infrastructure | ✅ Completed |
+| Dive Into Pentesting | 🔒 Premium |
+| Cyber Kill Chain | ⏳ Planned |
+| Penetration Testing Frameworks | ⏳ Planned |
+| Topic Rewind Recap | ⏳ Planned |
 
 ---
 
@@ -79,20 +91,20 @@ Penetration-Testing-Foundations
 │
 ├── README.md
 │
+├── Guided-Pentest-Infrastructure/
+│   ├── Enumeration.md
+│   ├── Vulnerability-Analysis.md
+│   ├── Initial-Access.md
+│   ├── Post-Exploitation.md
+│   └── Reporting.md
+│
 ├── 01-Reconnaissance-and-Enumeration.md
 ├── 02-Task-3-Insecure-Direct-Object-Reference-IDOR.md
 ├── 03-Weak-Password-Reset.md
 ├── 04-Admin-Panel-Access.md
 ├── 05-Remote-Code-Execution.md
-├── 06-The-Attack-Chain.md          (Coming Soon)
-├── Final-Pentest-Report.md         (Coming Soon)
 │
-└── images/
-      ├── Reconnaissance/
-      ├── IDOR/
-      ├── Weak Password Reset/
-      ├── Admin Panel Access/
-      └── Remote Code Execution/
+└── screenshot/
 ```
 
 ---
@@ -102,35 +114,54 @@ Penetration-Testing-Foundations
 ## Reconnaissance
 
 - Information Gathering
-- Directory Enumeration
+- Service Enumeration
 - Technology Fingerprinting
 - HTTP Enumeration
+- Network Enumeration
 
-## Web Security Testing
+---
 
-- Authentication Testing
-- Access Control Testing
-- IDOR Discovery
-- Password Reset Testing
-- File Upload Testing
-- Remote Code Execution
+## Vulnerability Analysis
+
+- Version Identification
+- CVE Research
+- Searchsploit
+- Vulnerability Validation
+- Exploit Selection
+
+---
 
 ## Exploitation
 
 - IDOR
 - Weak Password Reset
 - Authentication Bypass
-- File Upload Bypass
-- PHP Web Shell
+- Admin Panel Access
+- Remote Code Execution
+- Metasploit Framework
 - Reverse Shell
-- Sensitive File Disclosure
+- Initial Foothold
+
+---
+
+## Post Exploitation
+
+- Linux Enumeration
+- Privilege Escalation
+- Sensitive File Discovery
+- SSH Authentication
+- Root Access
+
+---
 
 ## Reporting
 
+- Executive Summary
+- Technical Documentation
 - Evidence Collection
-- Vulnerability Documentation
-- Attack Chain Analysis
-- Professional Write-up
+- Vulnerability Reporting
+- Risk Assessment
+- Remediation Recommendations
 
 ---
 
@@ -138,41 +169,39 @@ Penetration-Testing-Foundations
 
 | Deliverable | Status |
 |-------------|--------|
-| Reconnaissance Write-up | ✅ |
-| IDOR Write-up | ✅ |
-| Weak Password Reset Write-up | ✅ |
-| Admin Panel Access Write-up | ✅ |
-| Remote Code Execution Write-up | ✅ |
-| Attack Chain Write-up | ✅ |
-| Professional Penetration Test Report | ⏳ |
+| Guided Pentest: Web Documentation | ✅ |
+| Guided Pentest: Infrastructure Documentation | ✅ |
+| Screenshots & Evidence | ✅ |
+| Technical Write-ups | ✅ |
+| Professional Pentest Report | 🚧 Ongoing |
 
 ---
 
-# 🔗 Vulnerability Chain
+# 🔗 Attack Workflow
 
 ```text
 Reconnaissance
       │
       ▼
-IDOR
+Enumeration
       │
       ▼
-Weak Password Reset
+Vulnerability Analysis
       │
       ▼
-Administrator Access
-      │
-      ▼
-Insecure File Upload
-      │
-      ▼
-Remote Code Execution
+Exploitation
       │
       ▼
 Reverse Shell
       │
       ▼
-Read Flag
+Initial Foothold
+      │
+      ▼
+Privilege Escalation
+      │
+      ▼
+Reporting
 ```
 
 ---
@@ -190,21 +219,13 @@ No testing was performed against unauthorized systems.
 ```text
 Penetration Testing Foundations
 
-█████████████████████████████████░░░░░░░░░░ 64%
+██████████████████████████████████████░░░░░░░░ 71%
 
-🚧 Guided Pentest: Web
-    ✔ Introduction
-    ✔ Reconnaissance & Enumeration
-    ✔ IDOR
-    ✔ Weak Password Reset
-    ✔ Admin Panel Access
-    ✔ Remote Code Execution
-    ◐ Attack Chain
-    ○ Conclusion
+✔ Guided Pentest: Web
 
-○ Guided Pentest: Infrastructure
+✔ Guided Pentest: Infrastructure
 
-○ Dive Into Pentesting
+🔒 Dive Into Pentesting (Premium)
 
 ○ Cyber Kill Chain
 
@@ -215,12 +236,22 @@ Penetration Testing Foundations
 
 ---
 
+# 🎯 Next Learning Objectives
+
+- PortSwigger Academy (Web Security)
+- HTB Academy (Web Requests & Network Enumeration)
+- Cyber Kill Chain
+- Penetration Testing Frameworks
+- Active Directory Attacks
+
+---
+
 <p align="center">
 
 ### 📚 TryHackMe Jr Penetration Tester Learning Path
 
-**Learn • Practice • Exploit • Document • Improve**
+**Learn • Enumerate • Exploit • Escalate • Report • Improve**
 
-⭐ Repository updated after completing each phase.
+⭐ Repository updated after completing each major room.
 
 </p>
