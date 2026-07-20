@@ -1,17 +1,16 @@
-<h1 align="center">
-🛡️ Cybersecurity Pentester Portfolio
-</h1>
+<h1 align="center">🛡️ Cybersecurity Pentester Portfolio</h1>
 
 <p align="center">
+  <b>Aspiring Penetration Tester</b><br>
+  IT Infrastructure Engineer ➜ Offensive Security
+</p>
 
+<p align="center">
 <img src="https://img.shields.io/badge/Role-Aspiring%20Penetration%20Tester-red?style=for-the-badge">
-
-<img src="https://img.shields.io/badge/Current%20Focus-Web%20Application%20Security-blue?style=for-the-badge">
-
-<img src="https://img.shields.io/badge/TryHackMe-Completed%202%20Guided%20Labs-success?style=for-the-badge">
-
+<img src="https://img.shields.io/badge/Focus-Web%20Application%20Security-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/TryHackMe-Foundations%20Completed-success?style=for-the-badge">
+<img src="https://img.shields.io/badge/PortSwigger-Authentication%20In%20Progress-orange?style=for-the-badge">
 <img src="https://img.shields.io/badge/Status-Actively%20Learning-brightgreen?style=for-the-badge">
-
 </p>
 
 ---
@@ -20,177 +19,112 @@
 
 Hi, I'm **Calvin**.
 
-I'm transitioning from an **IT Infrastructure Engineer** to a **Penetration Tester**.
+I'm transitioning from an **IT Infrastructure Engineer** into a **Penetration Tester**.
 
-This repository documents my hands-on cybersecurity learning journey through **TryHackMe**, **PortSwigger Academy**, and **Hack The Box Academy**, focusing on practical offensive security skills.
+This repository documents my hands-on cybersecurity journey through:
 
-Topics include:
+- 🟢 TryHackMe
+- 🟠 PortSwigger Web Security Academy
+- 🔵 Hack The Box Academy
 
+Current focus:
+
+- Authentication Testing
 - Web Application Security
-- Infrastructure Penetration Testing
-- Linux Privilege Escalation
-- Active Directory
-- Enumeration
-- Vulnerability Assessment
-- Technical Reporting
-
-The objective is to build a professional penetration testing portfolio that demonstrates real technical skills through documented labs and write-ups.
+- Burp Suite
+- HTTP & Enumeration
 
 ---
 
-# 🎯 Learning Roadmap
+# 🎯 Current Mission
+
+| Platform | Status |
+|----------|--------|
+| ✅ TryHackMe Foundations | Completed |
+| 🚧 PortSwigger Authentication | In Progress |
+| ⏳ SQL Injection | Planned |
+| ⏳ Access Control | Planned |
+| ⏳ File Upload | Planned |
+| ⏳ SSRF / XXE | Planned |
+| ⏳ HTB Academy | Planned |
+| 🎯 CPTS | Target |
+
+---
+
+# 🗺️ Learning Roadmap
 
 ```text
-TryHackMe Foundations
-        │
-        ▼
-PortSwigger Academy
-(Web Security)
-        │
-        ▼
-Hack The Box Academy
-(Web + AD)
-        │
-        ▼
-Active Directory Labs
-        │
-        ▼
-Pro Labs
-        │
-        ▼
-Junior Penetration Tester
+Networking
+    │
+Linux
+    │
+Web Fundamentals
+    │
+Authentication
+    │
+SQL Injection
+    │
+Access Control
+    │
+File Upload
+    │
+SSRF / XXE
+    │
+HTB Academy
+    │
+CPTS
+    │
+PNPT
+    │
+OSCP
 ```
 
 ---
 
-# 📊 Current Progress
+# 📚 Latest Labs
 
-| Platform | Progress |
-|----------|----------|
-| 🟢 TryHackMe | 🚧 In Progress |
-| 🟡 PortSwigger Academy | ⏳ Starting Next |
-| 🔵 Hack The Box Academy | ⏳ Planned |
-| 🟣 Active Directory | ⏳ Planned |
-| ⚪ Bug Bounty | Future Goal |
-
----
-
-# 🧰 Technical Skills
-
-## Networking
-
-- TCP/IP
-- DNS
-- HTTP / HTTPS
-- SSH
-- SMB
+| Lab | Status |
+|------|--------|
+| ✅ Username Enumeration via Different Responses | Completed |
+| ✅ Username Enumeration via Subtly Different Responses | Completed |
+| 🚧 Username Enumeration via Response Timing | In Progress |
+| ⏳ Broken Brute-force Protection | Planned |
+| ⏳ Password Reset Poisoning | Planned |
 
 ---
 
-## Web Security
+# 🧰 Skills Matrix
 
-- Authentication Testing
-- Access Control
-- Session Management
-- IDOR
-- Weak Password Reset
-- Remote Code Execution
-- File Upload
-- Reverse Shell
+```text
+Burp Suite         ███████░░░
+Authentication     ███████░░░
+HTTP               ███████░░░
+Enumeration        ██████░░░░
+SQL Injection      ██░░░░░░░░
+XSS                ██░░░░░░░░
+Access Control     █░░░░░░░░░
+```
 
 ---
 
-## Enumeration
+# 🛠️ Tools
 
+- Burp Suite Community
 - Nmap
 - Gobuster
-- Searchsploit
-- Curl
-- WhatWeb
-- Nikto
 - FFUF
+- Wireshark
+- Metasploit (Learning)
+- BloodHound (Planned)
 
 ---
 
-## Exploitation
+# 🏆 Certification Roadmap
 
-- Burp Suite
-- Metasploit Framework
-- Reverse Shell
-- Initial Access
-- Linux Enumeration
-- Privilege Escalation
-
----
-
-## Reporting
-
-- Technical Documentation
-- Vulnerability Reporting
-- Evidence Collection
-- Executive Summary
-- Risk Assessment
-
----
-
-# 🛠 Tools
-
-| Tool | Status |
-|-------|--------|
-| Burp Suite Community | ✅ |
-| Nmap | ✅ |
-| Gobuster | ✅ |
-| Searchsploit | ✅ |
-| Metasploit | ✅ |
-| Wireshark | ✅ |
-| CrackMapExec | 🔄 Learning |
-| BloodHound | 🔄 Learning |
-
----
-
-# 📚 Learning Platforms
-
-## 🔴 TryHackMe
-
-### Jr Penetration Tester Path
-
-| Module | Status |
-|---------|--------|
-| Penetration Testing Foundations | ✅ Guided Labs Completed |
-| Network Reconnaissance | 🚧 |
-| Web Fundamentals | ⏳ |
-| Active Directory | ⏳ |
-
-### Completed Rooms
-
-- ✅ Guided Pentest: Web
-- ✅ Guided Pentest: Infrastructure
-
----
-
-## 🟠 PortSwigger Academy
-
-Upcoming Modules
-
-- SQL Injection
-- Cross-Site Scripting (XSS)
-- Authentication
-- Access Control
-- File Upload
-- SSRF
-- XXE
-
----
-
-## 🔵 Hack The Box Academy
-
-Upcoming Modules
-
-- Linux Fundamentals
-- Web Requests
-- Network Enumeration
-- Web Attacks
-- Active Directory
+- ⬜ Security+
+- ⬜ CPTS
+- ⬜ PNPT
+- ⬜ OSCP
 
 ---
 
@@ -199,81 +133,50 @@ Upcoming Modules
 ```text
 Cybersecurity-Pentester-Portfolio
 │
-├── 01. TryHackMe-THM/
-│   └── 01. Jr-Penetration-Tester/
-│       ├── 01. Penetration-Testing-Foundations/
-│       ├── 02. Network-Reconnaissance/
-│       └── ...
-│
-├── HTB-Academy/
-│
-├── PortSwigger-Academy/
-│
+├── 01. TryHackMe-THM
+├── 02. PortSwigger-Academy
+│   ├── Authentication
+│   ├── SQL Injection
+│   ├── Access Control
+│   └── ...
+├── HTB-Academy
+├── Notes
+├── Cheatsheets
 └── README.md
 ```
 
 ---
 
-# 📈 Learning Progress
+# 📈 Learning Statistics
 
-```text
-Cybersecurity Learning Journey
-
-█████████████████░░░░░░░░░░░░░░░░░░░░░ 42%
-
-✔ Guided Pentest: Web
-
-✔ Guided Pentest: Infrastructure
-
-🚧 Network Reconnaissance
-
-⬜ PortSwigger Academy
-
-⬜ HTB Academy
-
-⬜ Active Directory
-
-⬜ Bug Bounty
-```
+| Platform | Labs |
+|----------|-----:|
+| TryHackMe | 2 |
+| PortSwigger | 3 |
+| HTB Academy | 0 |
+| Total Write-ups | 2 |
 
 ---
 
-# 🏆 Certification Roadmap
+# 🎯 Career Goal
 
-- CompTIA Security+
-- CPTS
-- PNPT
-- OSCP
-
----
-
-# 🎯 Career Goals
-
-- Build a professional penetration testing portfolio
-- Master Web Application Security
-- Master Active Directory Security
-- Develop strong reporting skills
-- Participate in Bug Bounty programs
-- Become a Junior Penetration Tester
+Become a highly skilled **Web Application Penetration Tester**, then expand into **Active Directory**, **Infrastructure**, and **Red Team Operations**.
 
 ---
 
 # ⚠️ Disclaimer
 
-All activities documented in this repository were performed exclusively within authorized laboratory environments such as:
+All activities documented in this repository were performed exclusively in authorized lab environments:
 
 - TryHackMe
-- PortSwigger Academy
+- PortSwigger Web Security Academy
 - Hack The Box Academy
 
-This repository is intended solely for educational and portfolio purposes.
+This repository is intended for educational and portfolio purposes only.
 
 ---
 
 <p align="center">
-
-⭐ Thanks for visiting my portfolio!
-
-I'm continuously updating this repository as I complete new labs and learning paths.
-
+⭐ Thanks for visiting my portfolio.<br>
+<i>Learning by Doing.</i>
 </p>
