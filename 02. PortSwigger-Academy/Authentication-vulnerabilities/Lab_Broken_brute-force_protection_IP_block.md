@@ -396,6 +396,191 @@ This can ultimately lead to account compromise.
 
 ---
 
+---
+
+# 🧠 Mentor Notes
+
+This lab demonstrates that authentication security cannot be evaluated by checking account lockout mechanisms alone.
+
+At first glance, the application appears to implement a secure defence by blocking an IP address after three consecutive failed login attempts.
+
+Many developers would consider this sufficient protection against brute-force attacks.
+
+However, penetration testing is not about testing individual security controls in isolation.
+
+It is about understanding how the entire authentication workflow behaves.
+
+---
+
+## Understanding the Logic Flaw
+
+The vulnerability exists because the application resets the IP-based failed login counter whenever **any account successfully authenticates**.
+
+This creates an opportunity for an attacker who already owns a legitimate account.
+
+Instead of waiting for the IP address to become blocked, the attacker deliberately performs two failed login attempts against the victim's account, then logs into their own account successfully.
+
+```
+Carlos -> Wrong Password
+Carlos -> Wrong Password
+Wiener -> Correct Password
+
+IP Counter Reset
+
+Carlos -> Wrong Password
+Carlos -> Wrong Password
+Wiener -> Correct Password
+```
+
+This sequence can be repeated indefinitely.
+
+As a result, the attacker never reaches the lockout threshold while continuously brute-forcing another user's password.
+
+The protection mechanism exists, but its business logic makes it ineffective.
+
+---
+
+## Why Resource Pool Was Important
+
+One of the most valuable lessons from this lab is understanding why Burp Suite Resource Pool was configured with:
+
+```
+Maximum concurrent requests = 1
+```
+
+The attack depends on the exact order of requests.
+
+If Burp sends multiple requests simultaneously, the server may process them in a different order.
+
+For example:
+
+```
+Carlos
+Carlos
+Carlos
+Wiener
+```
+
+instead of
+
+```
+Carlos
+Carlos
+Wiener
+Carlos
+Carlos
+Wiener
+```
+
+When this happens, the IP becomes blocked before the successful login request is processed.
+
+Using only one concurrent request guarantees that every request reaches the server sequentially, preserving the attack logic.
+
+This demonstrates that exploitation sometimes depends more on request ordering than on the payload itself.
+
+---
+
+## Real-World Scenario
+
+Imagine a corporate VPN portal.
+
+An attacker legitimately owns a standard employee account.
+
+Instead of attacking their own credentials, they continuously target the administrator's account.
+
+```
+Administrator -> Wrong Password
+Administrator -> Wrong Password
+Attacker      -> Successful Login
+
+Counter Reset
+```
+
+By repeating this sequence thousands of times, the attacker bypasses the intended IP lockout protection.
+
+Eventually, if the administrator uses a weak password, the attacker successfully compromises the account.
+
+This is exactly why business logic testing is a critical component of professional penetration testing.
+
+---
+
+## Security Impact
+
+If exploited in a production environment, this vulnerability may allow attackers to:
+
+- Bypass IP-based brute-force protection.
+- Perform unlimited online password guessing.
+- Compromise privileged accounts protected only by passwords.
+- Increase the likelihood of credential compromise without triggering defensive mechanisms.
+
+Although no software vulnerability exists at the code level, the flawed authentication workflow significantly weakens the application's security.
+
+---
+
+## Mitigation
+
+Developers should ensure that failed login counters are associated with the target account rather than being globally reset after any successful authentication.
+
+Recommended improvements include:
+
+- Track failed attempts per account.
+- Track failed attempts per IP address.
+- Track failed attempts per session.
+- Avoid resetting counters for unrelated accounts.
+- Introduce exponential backoff or temporary delays.
+- Require Multi-Factor Authentication (MFA) for sensitive accounts.
+- Log and monitor repeated failed login attempts.
+
+A properly designed authentication system should never allow one user's successful login to reset another user's failed login history.
+
+---
+
+## Skills Practiced
+
+During this lab, the following penetration testing skills were exercised:
+
+- Authentication Testing
+- Business Logic Testing
+- Burp Suite Intruder
+- Pitchfork Attack Configuration
+- Resource Pool Configuration
+- Sequential Request Execution
+- Online Password Brute Force
+- HTTP Response Analysis
+
+---
+
+## OWASP Top 10 Mapping
+
+| Category | Mapping |
+|----------|---------|
+| OWASP Top 10 (2021) | A07 – Identification and Authentication Failures |
+
+---
+
+## MITRE ATT&CK Mapping
+
+| Technique | Description |
+|-----------|-------------|
+| T1110 | Brute Force |
+| T1110.001 | Password Guessing |
+
+---
+
+## Key Takeaway
+
+> Authentication security is not only about limiting failed login attempts.
+
+> It is equally important to ensure that authentication workflows cannot be manipulated to bypass those protections.
+
+Professional penetration testers should always ask:
+
+> "Can I abuse the application's business logic instead of attacking the security control directly?"
+
+That mindset is what separates tool operators from professional penetration testers.
+
+---
+
 # Conclusion
 
 This lab demonstrates that effective authentication security depends not only on implementing brute-force protection but also on ensuring that the underlying business logic cannot be abused.
