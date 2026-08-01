@@ -1,16 +1,24 @@
 <h1 align="center">🛡️ Cybersecurity Pentester Portfolio</h1>
 
 <p align="center">
-  <b>Aspiring Penetration Tester</b><br>
-  IT Infrastructure Engineer ➜ Offensive Security
+<b>Web Application Penetration Testing Portfolio</b><br>
+IT Infrastructure Engineer ➜ Offensive Security
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Role-Aspiring%20Penetration%20Tester-red?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Role-Junior%20Pentester-red?style=for-the-badge">
+
 <img src="https://img.shields.io/badge/Focus-Web%20Application%20Security-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/TryHackMe-Foundations%20Completed-success?style=for-the-badge">
-<img src="https://img.shields.io/badge/PortSwigger-Authentication%20In%20Progress-orange?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Platform-PortSwigger-orange?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/TryHackMe-Completed-success?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/HTB-Academy-informational?style=for-the-badge">
+
 <img src="https://img.shields.io/badge/Status-Actively%20Learning-brightgreen?style=for-the-badge">
+
 </p>
 
 ---
@@ -19,35 +27,122 @@
 
 Hi, I'm **Calvin**.
 
-I'm transitioning from an **IT Infrastructure Engineer** into a **Penetration Tester**.
+I am transitioning from an **IT Infrastructure Engineer** to a **Web Application Penetration Tester**, building practical offensive security skills through hands-on labs and realistic attack scenarios.
 
-This repository documents my hands-on cybersecurity journey through:
-
-- 🟢 TryHackMe
-- 🟠 PortSwigger Web Security Academy
-- 🔵 Hack The Box Academy
-
-Current focus:
-
-- Authentication Testing
-- Web Application Security
-- Burp Suite
-- HTTP & Enumeration
+This repository serves as my cybersecurity portfolio, documenting my learning journey, technical write-ups, and practical experience across multiple security training platforms.
 
 ---
 
-# 🎯 Current Mission
+# 🚀 Portfolio Highlights
 
-| Platform | Status |
+✅ Professional Lab Write-ups
+
+✅ Authentication Testing
+
+✅ Web Application Security
+
+✅ Burp Suite Professional
+
+✅ HTTP Protocol Analysis
+
+✅ Enumeration Methodology
+
+✅ OWASP Top 10 (In Progress)
+
+---
+
+# 📊 Portfolio Statistics
+
+| Category | Progress |
+|-----------|---------:|
+| 🧪 Labs Completed | Growing |
+| 📝 Professional Write-ups | Growing |
+| 🌐 Platforms | 3 |
+| 🛠️ Main Tool | Burp Suite Professional |
+| 🎯 Current Goal | CPTS |
+
+---
+
+# 🎯 Current Learning Focus
+
+| Module | Status |
 |----------|--------|
-| ✅ TryHackMe Foundations | Completed |
-| 🚧 PortSwigger Authentication | In Progress |
-| ⏳ SQL Injection | Planned |
+| ✅ Authentication Vulnerabilities | In Progress |
 | ⏳ Access Control | Planned |
+| ⏳ SQL Injection | Planned |
 | ⏳ File Upload | Planned |
-| ⏳ SSRF / XXE | Planned |
-| ⏳ HTB Academy | Planned |
-| 🎯 CPTS | Target |
+| ⏳ SSRF | Planned |
+| ⏳ XXE | Planned |
+| ⏳ Business Logic Vulnerabilities | Planned |
+| ⏳ API Testing | Planned |
+
+---
+
+# 📚 Featured Write-ups
+
+## 🔐 Authentication
+
+- ✅ Username Enumeration via Different Responses
+- ✅ Username Enumeration via Subtly Different Responses
+- ✅ Username Enumeration via Response Timing
+- ✅ Broken Brute-force Protection
+- ✅ 2FA Simple Bypass
+- ✅ 2FA Broken Logic
+
+---
+
+# 🛠️ Technical Skills
+
+## Web Application Security
+
+- Authentication Testing
+- Session Management
+- Cookie Manipulation
+- HTTP Request Analysis
+- Enumeration
+- Burp Suite
+- Web Proxy
+- Repeater
+- Intruder
+
+---
+
+## Security Concepts
+
+- OWASP Top 10
+- Authentication
+- Authorization
+- Business Logic Vulnerabilities
+- HTTP Methods
+- Cookies
+- Sessions
+- CSRF
+- Access Control
+
+---
+
+## Infrastructure
+
+- Linux
+- Windows
+- Active Directory (Learning)
+- Networking
+- Virtualization
+
+---
+
+# 📈 Skills Progress
+
+```text
+Burp Suite             █████████░░
+HTTP                   █████████░░
+Authentication         █████████░░
+Enumeration            ████████░░░
+Web Security           ███████░░░░
+SQL Injection          ██░░░░░░░░░
+XSS                    ██░░░░░░░░░
+Access Control         █░░░░░░░░░░
+```
 
 ---
 
@@ -55,76 +150,37 @@ Current focus:
 
 ```text
 Networking
-    │
+      │
 Linux
-    │
+      │
+HTTP
+      │
 Web Fundamentals
-    │
+      │
 Authentication
-    │
+      │
 SQL Injection
-    │
+      │
 Access Control
-    │
+      │
 File Upload
-    │
-SSRF / XXE
-    │
+      │
+XXE
+      │
+SSRF
+      │
+Business Logic
+      │
+API Security
+      │
 HTB Academy
-    │
+      │
 CPTS
-    │
+      │
 PNPT
-    │
+      │
 OSCP
 ```
-
----
-
-# 📚 Latest Labs
-
-| Lab | Status |
-|------|--------|
-| ✅ Username Enumeration via Different Responses | Completed |
-| ✅ Username Enumeration via Subtly Different Responses | Completed |
-| 🚧 Username Enumeration via Response Timing | In Progress |
-| ⏳ Broken Brute-force Protection | Planned |
-| ⏳ Password Reset Poisoning | Planned |
-
----
-
-# 🧰 Skills Matrix
-
-```text
-Burp Suite         ███████░░░
-Authentication     ███████░░░
-HTTP               ███████░░░
-Enumeration        ██████░░░░
-SQL Injection      ██░░░░░░░░
-XSS                ██░░░░░░░░
-Access Control     █░░░░░░░░░
-```
-
----
-
-# 🛠️ Tools
-
-- Burp Suite Community
-- Nmap
-- Gobuster
-- FFUF
-- Wireshark
-- Metasploit (Learning)
-- BloodHound (Planned)
-
----
-
-# 🏆 Certification Roadmap
-
-- ⬜ Security+
-- ⬜ CPTS
-- ⬜ PNPT
-- ⬜ OSCP
 
 ---
 
@@ -134,33 +190,73 @@ Access Control     █░░░░░░░░░
 Cybersecurity-Pentester-Portfolio
 │
 ├── 01. TryHackMe-THM
+│
 ├── 02. PortSwigger-Academy
-│   ├── Authentication
-│   ├── SQL Injection
-│   ├── Access Control
-│   └── ...
-├── HTB-Academy
-├── Notes
+│      ├── Authentication
+│      ├── SQL Injection
+│      ├── Access Control
+│      ├── File Upload
+│      ├── SSRF
+│      ├── XXE
+│      └── ...
+│
+├── 03. HTB-Academy
+│
 ├── Cheatsheets
+│
+├── Notes
+│
 └── README.md
 ```
 
 ---
 
-# 📈 Learning Statistics
+# 🧰 Tools
 
-| Platform | Labs |
-|----------|-----:|
-| TryHackMe | 2 |
-| PortSwigger | 3 |
-| HTB Academy | 0 |
-| Total Write-ups | 2 |
+| Category | Tools |
+|-----------|-------|
+| Web Proxy | Burp Suite Professional |
+| Scanning | Nmap |
+| Directory Enumeration | Gobuster, FFUF |
+| Network Analysis | Wireshark |
+| Exploitation | Metasploit (Learning) |
+| Active Directory | BloodHound (Learning) |
+
+---
+
+# 🏆 Certification Roadmap
+
+| Certification | Status |
+|---------------|--------|
+| CPTS | Current Goal |
+| OSCP | Long-term Goal |
+
+---
+
+# 📈 Learning Philosophy
+
+> **Learn → Practice → Document → Repeat**
+
+Every completed lab includes:
+
+- Technical explanation
+- Step-by-step exploitation
+- Root cause analysis
+- Security impact
+- Mitigation
+- Mentor Notes
+- Lessons learned
 
 ---
 
 # 🎯 Career Goal
 
-Become a highly skilled **Web Application Penetration Tester**, then expand into **Active Directory**, **Infrastructure**, and **Red Team Operations**.
+Become a professional **Web Application Penetration Tester**, then expand into:
+
+- Active Directory Security
+- Internal Network Penetration Testing
+- Infrastructure Security
+- Red Team Operations
 
 ---
 
@@ -177,6 +273,9 @@ This repository is intended for educational and portfolio purposes only.
 ---
 
 <p align="center">
-⭐ Thanks for visiting my portfolio.<br>
-<i>Learning by Doing.</i>
+
+⭐ Thank you for visiting my portfolio.
+
+**Learning • Practicing • Documenting • Improving**
+
 </p>
