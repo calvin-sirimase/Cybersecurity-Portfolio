@@ -1,4 +1,4 @@
-<h1 align="center">🛡️ Cybersecurity Pentester Portfolio</h1>
+<h1 align="center">🛡️ Cybersecurity Penetration Testing Portfolio</h1>
 
 <p align="center">
 <b>Web Application Penetration Testing Portfolio</b><br>
@@ -7,15 +7,15 @@ IT Infrastructure Engineer ➜ Offensive Security
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/Role-Junior%20Pentester-red?style=for-the-badge">
+<img src="https://img.shields.io/badge/Target-Junior%20Pentester-red?style=for-the-badge">
 
 <img src="https://img.shields.io/badge/Focus-Web%20Application%20Security-blue?style=for-the-badge">
 
-<img src="https://img.shields.io/badge/Platform-PortSwigger-orange?style=for-the-badge">
-
 <img src="https://img.shields.io/badge/TryHackMe-Completed-success?style=for-the-badge">
 
-<img src="https://img.shields.io/badge/HTB-Academy-informational?style=for-the-badge">
+<img src="https://img.shields.io/badge/PortSwigger-In%20Progress-orange?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/HTB%20Academy-Planned-informational?style=for-the-badge">
 
 <img src="https://img.shields.io/badge/Status-Actively%20Learning-brightgreen?style=for-the-badge">
 
@@ -27,54 +27,58 @@ IT Infrastructure Engineer ➜ Offensive Security
 
 Hi, I'm **Calvin**.
 
-I am transitioning from an **IT Infrastructure Engineer** to a **Web Application Penetration Tester**, building practical offensive security skills through hands-on labs and realistic attack scenarios.
+I am an **IT Infrastructure Engineer transitioning into Offensive Security**, with a current focus on **Web Application Penetration Testing**.
 
-This repository serves as my cybersecurity portfolio, documenting my learning journey, technical write-ups, and practical experience across multiple security training platforms.
+My infrastructure background gives me practical exposure to how systems, networks, servers, virtualization, and production environments operate. I am now building offensive security capabilities through structured learning, hands-on labs, vulnerability research, and technical documentation.
+
+This repository serves as my **Cybersecurity Penetration Testing Portfolio**, documenting my learning journey, technical write-ups, methodology, tools, and practical security exercises.
 
 ---
 
 # 🚀 Portfolio Highlights
 
-✅ Professional Lab Write-ups
-
-✅ Authentication Testing
-
-✅ Web Application Security
-
-✅ Burp Suite Professional
-
-✅ HTTP Protocol Analysis
-
-✅ Enumeration Methodology
-
-✅ OWASP Top 10 (In Progress)
+* ✅ TryHackMe — Junior Penetration Tester Path
+* 🔄 PortSwigger Web Security Academy
+* 🔐 Authentication Testing
+* 🔐 Access Control Testing
+* 🌐 Web Application Security
+* 📨 HTTP Request & Response Analysis
+* 🔎 Enumeration Methodology
+* 📝 Technical Security Write-ups
+* 📚 OWASP Top 10 — In Progress
+* 🎯 CPTS — Long-term Certification Goal
 
 ---
 
-# 📊 Portfolio Statistics
+# 📊 Portfolio Status
 
-| Category | Progress |
-|-----------|---------:|
-| 🧪 Labs Completed | Growing |
-| 📝 Professional Write-ups | Growing |
-| 🌐 Platforms | 3 |
-| 🛠️ Main Tool | Burp Suite Professional |
-| 🎯 Current Goal | CPTS |
+| Category               | Status                           |
+| ---------------------- | -------------------------------- |
+| 🧪 Hands-on Labs       | Actively Growing                 |
+| 📝 Technical Write-ups | Actively Growing                 |
+| 🌐 Current Focus       | Web Application Security         |
+| 🧰 Primary Platform    | PortSwigger Web Security Academy |
+| 🛡️ Completed Platform | TryHackMe                        |
+| 📚 Next Platform       | HTB Academy                      |
+| 🎯 Certification Goal  | CPTS                             |
+| 💼 Career Goal         | Junior Penetration Tester        |
 
 ---
 
 # 🎯 Current Learning Focus
 
-| Module | Status |
-|----------|--------|
-| ✅ Authentication Vulnerabilities | In Progress |
-| ⏳ Access Control | Planned |
-| ⏳ SQL Injection | Planned |
-| ⏳ File Upload | Planned |
-| ⏳ SSRF | Planned |
-| ⏳ XXE | Planned |
-| ⏳ Business Logic Vulnerabilities | Planned |
-| ⏳ API Testing | Planned |
+| Topic                            | Status      |
+| -------------------------------- | ----------- |
+| ✅ Authentication                 | Practicing  |
+| 🔄 Access Control                | In Progress |
+| ⏳ SQL Injection                  | Planned     |
+| ⏳ File Upload                    | Planned     |
+| ⏳ SSRF                           | Planned     |
+| ⏳ XXE                            | Planned     |
+| ⏳ Business Logic Vulnerabilities | Planned     |
+| ⏳ API Security                   | Planned     |
+
+The current focus is on understanding **how vulnerabilities work, how to identify them, how to exploit them safely, and how to document their security impact**.
 
 ---
 
@@ -82,103 +86,139 @@ This repository serves as my cybersecurity portfolio, documenting my learning jo
 
 ## 🔐 Authentication
 
-- ✅ Username Enumeration via Different Responses
-- ✅ Username Enumeration via Subtly Different Responses
-- ✅ Username Enumeration via Response Timing
-- ✅ Broken Brute-force Protection
-- ✅ 2FA Simple Bypass
-- ✅ 2FA Broken Logic
+* ✅ Username Enumeration via Different Responses
+* ✅ Username Enumeration via Subtly Different Responses
+* ✅ Username Enumeration via Response Timing
+* ✅ Broken Brute-force Protection
+* ✅ 2FA Simple Bypass
+* ✅ 2FA Broken Logic
+
+Additional write-ups will be added as new PortSwigger labs and security topics are completed.
 
 ---
 
 # 🛠️ Technical Skills
 
-## Web Application Security
+## 🌐 Web Application Security
 
-- Authentication Testing
-- Session Management
-- Cookie Manipulation
-- HTTP Request Analysis
-- Enumeration
-- Burp Suite
-- Web Proxy
-- Repeater
-- Intruder
-
----
-
-## Security Concepts
-
-- OWASP Top 10
-- Authentication
-- Authorization
-- Business Logic Vulnerabilities
-- HTTP Methods
-- Cookies
-- Sessions
-- CSRF
-- Access Control
+* Authentication Testing
+* Authorization & Access Control
+* Session Management
+* Cookie Manipulation
+* HTTP Request & Response Analysis
+* Web Enumeration
+* Parameter Manipulation
+* Burp Suite
+* Proxy
+* Repeater
+* Intruder
 
 ---
 
-## Infrastructure
+## 🔎 Security Concepts
 
-- Linux
-- Windows
-- Active Directory (Learning)
-- Networking
-- Virtualization
+* OWASP Top 10
+* Authentication
+* Authorization
+* Access Control
+* Business Logic Vulnerabilities
+* HTTP Methods
+* Cookies & Sessions
+* CSRF
+* Web Application Attack Surface
+* Vulnerability Identification
+* Security Impact Analysis
 
 ---
 
-# 📈 Skills Progress
+## 🖥️ Infrastructure & Systems
 
-```text
-Burp Suite             █████████░░
-HTTP                   █████████░░
-Authentication         █████████░░
-Enumeration            ████████░░░
-Web Security           ███████░░░░
-SQL Injection          ██░░░░░░░░░
-XSS                    ██░░░░░░░░░
-Access Control         █░░░░░░░░░░
-```
+* Linux
+* Windows
+* Networking
+* Windows Server
+* Active Directory — Learning
+* Virtualization
+* Infrastructure Security
+
+---
+
+# 📈 Skills Development
+
+| Skill          | Current Focus |
+| -------------- | ------------- |
+| Burp Suite     | █████████░░   |
+| HTTP Analysis  | █████████░░   |
+| Authentication | █████████░░   |
+| Enumeration    | ████████░░░   |
+| Web Security   | ███████░░░░   |
+| Access Control | ████░░░░░░░   |
+| SQL Injection  | ██░░░░░░░░░   |
+| XSS            | ██░░░░░░░░░   |
+| SSRF           | ░░░░░░░░░░░   |
+| API Security   | ░░░░░░░░░░░   |
+
+> Skill indicators represent my current learning focus and are continuously updated as I complete additional hands-on work.
 
 ---
 
 # 🗺️ Learning Roadmap
 
 ```text
-Networking
-      │
-Linux
-      │
-HTTP
-      │
+IT Infrastructure
+        │
+        ▼
+Networking & Systems
+        │
+        ▼
+Linux & Windows
+        │
+        ▼
 Web Fundamentals
-      │
+        │
+        ▼
+HTTP & Web Enumeration
+        │
+        ▼
 Authentication
-      │
-SQL Injection
-      │
+        │
+        ▼
 Access Control
-      │
+        │
+        ▼
+SQL Injection
+        │
+        ▼
+XSS
+        │
+        ▼
 File Upload
-      │
+        │
+        ▼
 XXE
-      │
+        │
+        ▼
 SSRF
-      │
+        │
+        ▼
 Business Logic
-      │
+        │
+        ▼
 API Security
-      │
+        │
+        ▼
 HTB Academy
-      │
+        │
+        ▼
 CPTS
-      │
-PNPT
-      │
+        │
+        ▼
+Junior Penetration Tester
+        │
+        ▼
+Advanced Web / Network / AD Pentesting
+        │
+        ▼
 OSCP
 ```
 
@@ -193,11 +233,14 @@ Cybersecurity-Pentester-Portfolio
 │
 ├── 02. PortSwigger-Academy
 │      ├── Authentication
-│      ├── SQL Injection
-│      ├── Access Control
-│      ├── File Upload
+│      ├── Access-Control
+│      ├── SQL-Injection
+│      ├── XSS
+│      ├── File-Upload
 │      ├── SSRF
 │      ├── XXE
+│      ├── Business-Logic
+│      ├── API-Security
 │      └── ...
 │
 ├── 03. HTB-Academy
@@ -213,62 +256,98 @@ Cybersecurity-Pentester-Portfolio
 
 # 🧰 Tools
 
-| Category | Tools |
-|-----------|-------|
-| Web Proxy | Burp Suite Professional |
-| Scanning | Nmap |
-| Directory Enumeration | Gobuster, FFUF |
-| Network Analysis | Wireshark |
-| Exploitation | Metasploit (Learning) |
-| Active Directory | BloodHound (Learning) |
+| Category              | Tools                 |
+| --------------------- | --------------------- |
+| Web Proxy             | Burp Suite            |
+| Network Scanning      | Nmap                  |
+| Directory Enumeration | Gobuster, FFUF        |
+| Network Analysis      | Wireshark             |
+| Exploitation          | Metasploit — Learning |
+| Active Directory      | BloodHound — Learning |
+| Operating Systems     | Kali Linux, Windows   |
 
 ---
 
 # 🏆 Certification Roadmap
 
-| Certification | Status |
-|---------------|--------|
-| CPTS | Current Goal |
-| OSCP | Long-term Goal |
+| Certification | Status            |
+| ------------- | ----------------- |
+| CPTS          | 🎯 Current Goal   |
+| OSCP          | 🔭 Long-term Goal |
+
+The current priority is to build practical penetration testing capability before pursuing advanced certifications.
 
 ---
 
-# 📈 Learning Philosophy
+# 📖 Learning Methodology
 
-> **Learn → Practice → Document → Repeat**
+> **Learn → Practice → Document → Review → Repeat**
 
-Every completed lab includes:
+Each significant lab or security exercise is documented with a focus on:
 
-- Technical explanation
-- Step-by-step exploitation
-- Root cause analysis
-- Security impact
-- Mitigation
-- Mentor Notes
-- Lessons learned
+* Technical explanation
+* Reconnaissance & enumeration
+* Attack surface identification
+* Exploitation methodology
+* Root cause analysis
+* Security impact
+* Mitigation / remediation
+* Lessons learned
+* Mentor Notes
+
+The goal is not simply to complete labs, but to understand **why a vulnerability exists, how it can be identified, how it can be exploited, and how it should be remediated**.
 
 ---
 
 # 🎯 Career Goal
 
-Become a professional **Web Application Penetration Tester**, then expand into:
+### 2027 Career Goal
 
-- Active Directory Security
-- Internal Network Penetration Testing
-- Infrastructure Security
-- Red Team Operations
+**Junior Penetration Tester**
+
+My current career transition path:
+
+```text
+IT Infrastructure Engineer
+          │
+          ▼
+Offensive Security Learning
+          │
+          ▼
+Web Application Pentesting
+          │
+          ▼
+HTB Academy
+          │
+          ▼
+CPTS
+          │
+          ▼
+Junior Penetration Tester
+```
+
+After establishing a strong foundation in web application security, I plan to expand into:
+
+* Active Directory Security
+* Internal Network Penetration Testing
+* Infrastructure Security
+* Privilege Escalation
+* Post-Exploitation
+* Red Team Operations
 
 ---
 
 # ⚠️ Disclaimer
 
-All activities documented in this repository were performed exclusively in authorized lab environments:
+All activities documented in this repository are performed exclusively in **authorized lab environments** or platforms designed for security training, including:
 
-- TryHackMe
-- PortSwigger Web Security Academy
-- Hack The Box Academy
+* TryHackMe
+* PortSwigger Web Security Academy
+* Hack The Box Academy
 
-This repository is intended for educational and portfolio purposes only.
+This repository is intended for **educational, research, and professional portfolio purposes only**.
+
+No unauthorized systems are targeted.
 
 ---
 
@@ -276,6 +355,6 @@ This repository is intended for educational and portfolio purposes only.
 
 ⭐ Thank you for visiting my portfolio.
 
-**Learning • Practicing • Documenting • Improving**
+<b>Learning • Practicing • Documenting • Improving</b>
 
 </p>
