@@ -1,7 +1,7 @@
-<h1 align="center">🛡️ Cybersecurity Penetration Testing Portfolio</h1>
+<h1 align="center">🛡️ Penetration Testing Portfolio</h1>
 
 <p align="center">
-<b>Web Application Penetration Testing Portfolio</b><br>
+<b>Web Application & Infrastructure Security</b><br>
 IT Infrastructure Engineer ➜ Offensive Security
 </p>
 
@@ -9,7 +9,7 @@ IT Infrastructure Engineer ➜ Offensive Security
 
 <img src="https://img.shields.io/badge/Target-Junior%20Pentester-red?style=for-the-badge">
 
-<img src="https://img.shields.io/badge/Focus-Web%20Application%20Security-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/Focus-Web%20%26%20Infrastructure%20Security-blue?style=for-the-badge">
 
 <img src="https://img.shields.io/badge/TryHackMe-Completed-success?style=for-the-badge">
 
@@ -31,7 +31,7 @@ I am an **IT Infrastructure Engineer transitioning into Offensive Security**, wi
 
 My infrastructure background gives me practical exposure to how systems, networks, servers, virtualization, and production environments operate. I am now building offensive security capabilities through structured learning, hands-on labs, vulnerability research, and technical documentation.
 
-This repository serves as my **Cybersecurity Penetration Testing Portfolio**, documenting my learning journey, technical write-ups, methodology, tools, and practical security exercises.
+This repository serves as my **Offensive Security Portfolio**, documenting my learning journey, technical write-ups, methodology, tools, and practical security exercises.
 
 ---
 
@@ -227,7 +227,7 @@ OSCP
 # 📂 Repository Structure
 
 ```text
-Cybersecurity-Pentester-Portfolio
+offensive-security-portfolio
 │
 ├── 01. TryHackMe-THM
 │
