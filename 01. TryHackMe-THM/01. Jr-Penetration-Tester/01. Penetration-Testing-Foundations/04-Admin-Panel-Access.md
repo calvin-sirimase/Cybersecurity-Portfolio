@@ -29,7 +29,7 @@ After compromising the administrator account, navigate to:
 
 The page allows administrators to upload company documents.
 
-![Admin Upload Page](./screenshot/Task-5-Admin-Panel-Access/01-admin-upload-page.png)
+![Admin Upload Page](./screenshots/Task-5-Admin-Panel-Access/01-admin-upload-page.png)
 
 ---
 
@@ -45,7 +45,7 @@ accept=".pdf,.docx,.jpg,.png"
 
 This restriction is enforced only by the browser and can be bypassed.
 
-![Inspect File Upload](./screenshot/Task-5-Admin-Panel-Access/02-inspect-accept.png)
+![Inspect File Upload](./screenshots/Task-5-Admin-Panel-Access/02-inspect-accept.png)
 
 ---
 
@@ -65,7 +65,7 @@ Error: File type not allowed.
 
 This confirms that server-side validation is present.
 
-![TXT Upload Failed](./screenshot/Task-5-Admin-Panel-Access/03-upload-txt-failed.png)
+![TXT Upload Failed](./screenshots/Task-5-Admin-Panel-Access/03-upload-txt-failed.png)
 
 ---
 
@@ -79,7 +79,7 @@ echo "<?php echo 'PHP is executing'; ?>" > test.phtml
 
 Upload succeeds because the application blocks only the `.php` extension while allowing `.phtml`.
 
-![PHTML Upload Success](./screenshot/Task-5-Admin-Panel-Access/04-upload-phtml-success.png)
+![PHTML Upload Success](./screenshots/Task-5-Admin-Panel-Access/04-upload-phtml-success.png)
 
 ---
 
@@ -99,7 +99,7 @@ PHP is executing
 
 This confirms that the uploaded PHP code is executed by the web server.
 
-![PHP Execution](./screenshot/Task-5-Admin-Panel-Access/05-phtml-executed.png)
+![PHP Execution](./screenshots/Task-5-Admin-Panel-Access/05-phtml-executed.png)
 
 ---
 

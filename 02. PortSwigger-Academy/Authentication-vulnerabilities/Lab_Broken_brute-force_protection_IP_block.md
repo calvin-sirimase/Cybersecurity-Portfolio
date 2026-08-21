@@ -295,7 +295,7 @@ Lab solved successfully.
 ## Lab Description
 
 ```
-Screenshot/Broken brute-force protection, IP block(1).png
+screenshots/Broken brute-force protection, IP block(1).png
 ```
 
 ---
@@ -303,7 +303,7 @@ Screenshot/Broken brute-force protection, IP block(1).png
 ## Burp Intruder Result
 
 ```
-Screenshot/image(438).png
+screenshots/image(438).png
 ```
 
 ---
@@ -311,7 +311,7 @@ Screenshot/image(438).png
 ## Lab Solved
 
 ```
-Screenshot/selesai.png
+screenshots/selesai.png
 ```
 
 ---

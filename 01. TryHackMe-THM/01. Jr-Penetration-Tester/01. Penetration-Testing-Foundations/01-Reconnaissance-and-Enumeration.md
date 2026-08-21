@@ -91,7 +91,7 @@ Before beginning any penetration test:
 ## Evidence
 
 ```
-screenshot/01-lab-information.png
+screenshots/01-lab-information.png
 ```
 
 ---
@@ -179,9 +179,9 @@ A correctly configured VPN ensures that all penetration testing traffic remains 
 ## Evidence
 
 ```
-screenshot/02-ip-a.png
+screenshots/02-ip-a.png
 
-screenshot/03-ip-route.png
+screenshots/03-ip-route.png
 ```
 
 ---
@@ -249,7 +249,7 @@ Although ICMP itself does not expose vulnerabilities, it confirms network reacha
 ## Evidence
 
 ```
-screenshot/04-ping.png
+screenshots/04-ping.png
 ```
 
 ---
@@ -366,7 +366,7 @@ Potentially intended for development or administration.
 ## Evidence
 
 ```
-screenshot/05-nmap.png
+screenshots/05-nmap.png
 ```
 
 ---
@@ -442,7 +442,7 @@ Session cookies without additional security attributes should be reviewed during
 ## Evidence
 
 ```
-screenshot/06-http-header.png
+screenshots/06-http-header.png
 ```
 
 ---
@@ -591,15 +591,15 @@ Publicly accessible configuration directories and upload locations often become 
 ## Evidence
 
 ```
-screenshot/07-gobuster.png
+screenshots/07-gobuster.png
 
-screenshot/08-config-directory.png
+screenshots/08-config-directory.png
 
-screenshot/09-uploads-directory.png
+screenshots/09-uploads-directory.png
 
-screenshot/10-uploads-documents.png
+screenshots/10-uploads-documents.png
 
-screenshot/11-includes-directory.png
+screenshots/11-includes-directory.png
 ```
 
 ---
@@ -695,19 +695,19 @@ Application mapping provides a complete understanding of available functionality
 ## Evidence
 
 ```
-screenshot/12-homepage.png
+screenshots/12-homepage.png
 
-screenshot/13-login.png
+screenshots/13-login.png
 
-screenshot/14-register.png
+screenshots/14-register.png
 
-screenshot/15-jobs.png
+screenshots/15-jobs.png
 
-screenshot/16-dashboard.png
+screenshots/16-dashboard.png
 
-screenshot/17-profile.png
+screenshots/17-profile.png
 
-screenshot/18-reset-password.png
+screenshots/18-reset-password.png
 ```
 
 ---
@@ -805,11 +805,11 @@ Technology fingerprinting helps attackers identify known framework vulnerabiliti
 ## Evidence
 
 ```
-screenshot/19-network-tab.png
+screenshots/19-network-tab.png
 
-screenshot/20-response.png
+screenshots/20-response.png
 
-screenshot/21-html-source.png
+screenshots/21-html-source.png
 ```
 
 ---
@@ -888,7 +888,7 @@ Although not vulnerabilities by themselves, these missing headers reduce the app
 ## Evidence
 
 ```
-screenshot/22-security-headers.png
+screenshots/22-security-headers.png
 ```
 
 ---
@@ -961,7 +961,7 @@ These issues should be validated further during authenticated testing.
 ## Evidence
 
 ```
-screenshot/23-cookie-analysis.png
+screenshots/23-cookie-analysis.png
 ```
 
 ---
