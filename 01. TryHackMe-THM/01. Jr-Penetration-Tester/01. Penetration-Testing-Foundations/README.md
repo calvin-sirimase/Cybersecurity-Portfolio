@@ -104,7 +104,7 @@ Penetration-Testing-Foundations
 ├── 04-Admin-Panel-Access.md
 ├── 05-Remote-Code-Execution.md
 │
-└── screenshot/
+└── screenshots/
 ```
 
 ---

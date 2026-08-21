@@ -44,7 +44,7 @@ The application requests an email address and generates a password reset token.
 
 ### Evidence
 
-![Reset Password Form](./screenshot/01-reset-password-page.png)
+![Reset Password Form](./screenshots/01-reset-password-page.png)
 
 ---
 
@@ -77,7 +77,7 @@ Reset Token
 
 ### Evidence
 
-![Own Token](./screenshot/Task%204%20-%20Weak%20Password%20Reset/02-own-reset-token.png)
+![Own Token](./screenshots/Task%204%20-%20Weak%20Password%20Reset/02-own-reset-token.png)
 
 ---
 
@@ -118,7 +118,7 @@ Reset URL:
 
 ### Evidence
 
-![Administrator Token](./screenshot/Task%204%20-%20Weak%20Password%20Reset/03-admin-reset-token.png)
+![Administrator Token](./screenshots/Task%204%20-%20Weak%20Password%20Reset/03-admin-reset-token.png)
 
 ---
 
@@ -138,7 +138,7 @@ Submit the form.
 
 ### Evidence
 
-![Reset Password](./screenshot/Task%204%20-%20Weak%20Password%20Reset/04-reset-admin-password.png)
+![Reset Password](./screenshots/Task%204%20-%20Weak%20Password%20Reset/04-reset-admin-password.png)
 
 ---
 
@@ -162,7 +162,7 @@ Login succeeds.
 
 ### Evidence
 
-![Administrator Login](./screenshot/Task%204%20-%20Weak%20Password%20Reset/05-admin-login.png)
+![Administrator Login](./screenshots/Task%204%20-%20Weak%20Password%20Reset/05-admin-login.png)
 
 ---
 
@@ -178,7 +178,7 @@ New menu items become available:
 
 ### Evidence
 
-![Administrator Dashboard](./screenshot/Task%204%20-%20Weak%20Password%20Reset/06-admin-dashboard.png)
+![Administrator Dashboard](./screenshots/Task%204%20-%20Weak%20Password%20Reset/06-admin-dashboard.png)
 
 ---
 
@@ -197,7 +197,7 @@ Examples include:
 
 ### Evidence
 
-![Admin Panel](./screenshot/Task%204%20-%20Weak%20Password%20Reset/07-admin-panel.png)
+![Admin Panel](./screenshots/Task%204%20-%20Weak%20Password%20Reset/07-admin-panel.png)
 
 ---
 
