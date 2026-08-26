@@ -92,6 +92,8 @@ The current focus is on understanding **how vulnerabilities work, how to identif
 * ✅ Broken Brute-force Protection
 * ✅ 2FA Simple Bypass
 * ✅ 2FA Broken Logic
+* ✅ Lab: Brute-forcing a stay-logged-in cookie
+* ✅ Lab: Offline password cracking
 
 Additional write-ups will be added as new PortSwigger labs and security topics are completed.
 
