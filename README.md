@@ -41,6 +41,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 * 🔄 PortSwigger Web Security Academy
 * 🔐 Authentication Testing — 10 labs documented
 * 🔐 Access Control Testing — 13 labs documented
+* 🔄 CSRF Testing — In Progress
 * 🌐 Web Application Security
 * 📨 HTTP Request & Response Analysis
 * 🔎 Enumeration Methodology
@@ -71,6 +72,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 | -------------------------------- | ----------- |
 | ✅ Authentication | Practicing |
 | 🔄 Access Control | In Progress |
+| 🔄 CSRF | In Progress |
 | ⏳ SQL Injection | Planned |
 | ⏳ File Upload | Planned |
 | ⏳ SSRF | Planned |
@@ -113,6 +115,11 @@ The current focus is on understanding **how vulnerabilities work, how to identif
 * ✅ Multi-step Process with No Access Control on One Step
 * ✅ Referer-based Access Control
 
+## 🛡️ CSRF
+
+* 🔄 CSRF — In Progress
+* 🎯 Focus: CSRF token validation, request method validation, SameSite bypasses, and Referer validation
+
 Additional write-ups will be added as new PortSwigger labs and security topics are completed.
 
 ---
@@ -128,6 +135,7 @@ Additional write-ups will be added as new PortSwigger labs and security topics a
 * HTTP Request & Response Analysis
 * Web Enumeration
 * Parameter Manipulation
+* CSRF Testing
 * Burp Suite
 * Proxy
 * Repeater
@@ -151,18 +159,6 @@ Additional write-ups will be added as new PortSwigger labs and security topics a
 
 ---
 
-## 🖥️ Infrastructure & Systems
-
-* Linux
-* Windows
-* Networking
-* Windows Server
-* Active Directory — Learning
-* Virtualization
-* Infrastructure Security
-
----
-
 # 📈 Skills Development
 
 | Skill | Current Focus |
@@ -173,6 +169,7 @@ Additional write-ups will be added as new PortSwigger labs and security topics a
 | Enumeration | ████████░░░ |
 | Web Security | ████████░░░ |
 | Access Control | ████████░░░ |
+| CSRF | ████░░░░░░░ |
 | SQL Injection | ██░░░░░░░░░ |
 | XSS | ██░░░░░░░░░ |
 | SSRF | ░░░░░░░░░░░ |
@@ -204,6 +201,9 @@ Authentication
         │
         ▼
 Access Control
+        │
+        ▼
+CSRF
         │
         ▼
 SQL Injection
