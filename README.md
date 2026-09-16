@@ -1,26 +1,15 @@
 <h1 align="center">🛡️ Penetration Testing Portfolio</h1>
 
-<p align="center">
-<b>Web Application & Infrastructure Security</b><br>
-IT Infrastructure ➜ Offensive Security
-</p>
+<p align="center"><b>Web Application & Infrastructure Security</b><br>IT Infrastructure ➜ Offensive Security</p>
 
 <p align="center">
-
 <img src="https://img.shields.io/badge/Target-Junior%20Pentester-red?style=for-the-badge">
-
 <img src="https://img.shields.io/badge/Focus-Web%20%26%20Infrastructure%20Security-blue?style=for-the-badge">
-
 <img src="https://img.shields.io/badge/TryHackMe-Completed-success?style=for-the-badge">
-
 <img src="https://img.shields.io/badge/PortSwigger-In%20Progress-orange?style=for-the-badge">
-
 <img src="https://img.shields.io/badge/HTB%20Academy-In%20Progress-informational?style=for-the-badge">
-
-<img src="https://img.shields.io/badge/CPTS-Certified-success?style=for-the-badge">
-
+<img src="https://img.shields.io/badge/CPTS-Planned-informational?style=for-the-badge">
 <img src="https://img.shields.io/badge/Status-Actively%20Learning-brightgreen?style=for-the-badge">
-
 </p>
 
 ---
@@ -49,7 +38,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 * 🔎 Reconnaissance & Enumeration Methodology
 * 📝 Technical Security Write-ups
 * 🧠 Living Pentesting Methodology
-* 🎓 CPTS — Certified
+* 🎯 CPTS — Planned / Target Certification
 
 ---
 
@@ -63,7 +52,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 | 🧰 Primary Platform | PortSwigger Web Security Academy |
 | 🛡️ Completed Platform | TryHackMe |
 | 📚 Next Platform | HTB Academy |
-| 🎓 Certification | CPTS — Certified |
+| 🎯 Certification Target | CPTS — Not Yet Obtained |
 | 💼 Career Goal | Junior Penetration Tester |
 
 ---
@@ -232,7 +221,7 @@ API Security
 HTB Academy
         │
         ▼
-CPTS — Certified
+CPTS — Target / Not Yet Obtained
         │
         ▼
 Junior Penetration Tester
@@ -268,7 +257,7 @@ Cybersecurity-Pentester-Portfolio
 │
 ├── 03. HTB-Academy
 │
-├── methodology/
+├── 04. methodology
 │      ├── reconnaissance.md
 │      ├── enumeration.md
 │      ├── web-pentesting.md
@@ -276,9 +265,7 @@ Cybersecurity-Pentester-Portfolio
 │      └── reporting.md
 │
 ├── Cheatsheets
-│
 ├── Notes
-│
 └── README.md
 ```
 
@@ -302,10 +289,10 @@ Cybersecurity-Pentester-Portfolio
 
 | Certification | Status |
 | ------------- | ----------------- |
-| CPTS | ✅ Certified |
+| CPTS | 🎯 Planned / Target — Not Yet Obtained |
 | OSCP | 🔭 Long-term Goal |
 
-The current priority is to build practical penetration testing capability and professional assessment experience.
+The current priority is to build practical penetration testing capability and professional assessment experience before pursuing advanced certifications.
 
 ---
 
@@ -349,7 +336,7 @@ Document Finding
 Recommend Remediation
 ```
 
-This repository separates **lab evidence** from **living methodology**. Lab write-ups document what was done; the `methodology/` directory captures reusable techniques, patterns, and lessons learned across the learning journey.
+This repository separates **lab evidence** from **living methodology**. Lab write-ups document what was done; the `04. methodology/` directory captures reusable techniques, patterns, and lessons learned across the learning journey.
 
 The goal is not simply to complete labs, but to understand **why a vulnerability exists, how it can be identified, how it can be exploited safely, what impact it has, and how it should be remediated**.
 
@@ -376,7 +363,7 @@ Web Application Pentesting
 HTB Academy
           │
           ▼
-CPTS — Certified
+CPTS — Target / Not Yet Obtained
           │
           ▼
 Junior Penetration Tester
@@ -407,10 +394,4 @@ No unauthorized systems are targeted.
 
 ---
 
-<p align="center">
-
-⭐ Thank you for visiting my portfolio.
-
-<b>Learning • Practicing • Documenting • Improving</b>
-
-</p>
+<p align="center">⭐ Thank you for visiting my portfolio.<br><b>Learning • Practicing • Documenting • Improving</b></p>
