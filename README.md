@@ -2,7 +2,7 @@
 
 <p align="center">
 <b>Web Application & Infrastructure Security</b><br>
-IT Infrastructure Engineer ➜ Offensive Security
+IT Infrastructure ➜ Offensive Security
 </p>
 
 <p align="center">
@@ -15,7 +15,9 @@ IT Infrastructure Engineer ➜ Offensive Security
 
 <img src="https://img.shields.io/badge/PortSwigger-In%20Progress-orange?style=for-the-badge">
 
-<img src="https://img.shields.io/badge/HTB%20Academy-Planned-informational?style=for-the-badge">
+<img src="https://img.shields.io/badge/HTB%20Academy-In%20Progress-informational?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/CPTS-Certified-success?style=for-the-badge">
 
 <img src="https://img.shields.io/badge/Status-Actively%20Learning-brightgreen?style=for-the-badge">
 
@@ -27,9 +29,9 @@ IT Infrastructure Engineer ➜ Offensive Security
 
 Hi, I'm **Calvin**.
 
-I am an **IT Infrastructure Engineer transitioning into Offensive Security**, with a current focus on **Web Application Penetration Testing**.
+I am an **IT Infrastructure professional transitioning into Offensive Security**, with a current focus on **Web Application Penetration Testing**.
 
-My infrastructure background gives me practical exposure to how systems, networks, servers, virtualization, and production environments operate. I am now building offensive security capabilities through structured learning, hands-on labs, vulnerability research, and technical documentation.
+My infrastructure background gives me practical exposure to systems, networks, servers, virtualization, and production environments. I am building offensive security capability through structured learning, hands-on labs, vulnerability research, and technical documentation.
 
 This repository serves as my **Offensive Security Portfolio**, documenting my learning journey, technical write-ups, methodology, tools, and practical security exercises.
 
@@ -44,10 +46,10 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 * 🔄 CSRF Testing — In Progress
 * 🌐 Web Application Security
 * 📨 HTTP Request & Response Analysis
-* 🔎 Enumeration Methodology
+* 🔎 Reconnaissance & Enumeration Methodology
 * 📝 Technical Security Write-ups
-* 📚 OWASP Top 10 — In Progress
-* 🎯 CPTS — Long-term Certification Goal
+* 🧠 Living Pentesting Methodology
+* 🎓 CPTS — Certified
 
 ---
 
@@ -61,7 +63,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 | 🧰 Primary Platform | PortSwigger Web Security Academy |
 | 🛡️ Completed Platform | TryHackMe |
 | 📚 Next Platform | HTB Academy |
-| 🎯 Certification Goal | CPTS |
+| 🎓 Certification | CPTS — Certified |
 | 💼 Career Goal | Junior Penetration Tester |
 
 ---
@@ -230,7 +232,7 @@ API Security
 HTB Academy
         │
         ▼
-CPTS
+CPTS — Certified
         │
         ▼
 Junior Penetration Tester
@@ -266,6 +268,13 @@ Cybersecurity-Pentester-Portfolio
 │
 ├── 03. HTB-Academy
 │
+├── methodology/
+│      ├── reconnaissance.md
+│      ├── enumeration.md
+│      ├── web-pentesting.md
+│      ├── linux-privilege-escalation.md
+│      └── reporting.md
+│
 ├── Cheatsheets
 │
 ├── Notes
@@ -289,34 +298,60 @@ Cybersecurity-Pentester-Portfolio
 
 ---
 
-# 🏆 Certification Roadmap
+# 🏆 Certifications
 
 | Certification | Status |
 | ------------- | ----------------- |
-| CPTS | 🎯 Current Goal |
+| CPTS | ✅ Certified |
 | OSCP | 🔭 Long-term Goal |
 
-The current priority is to build practical penetration testing capability before pursuing advanced certifications.
+The current priority is to build practical penetration testing capability and professional assessment experience.
 
 ---
 
-# 📖 Learning Methodology
+# 📖 Learning & Documentation Methodology
 
 > **Learn → Practice → Document → Review → Repeat**
 
-Each significant lab or security exercise is documented with a focus on:
+Each significant lab or security exercise is documented using a consistent framework:
 
-* Technical explanation
-* Reconnaissance & enumeration
-* Attack surface identification
-* Exploitation methodology
-* Root cause analysis
-* Security impact
-* Mitigation / remediation
-* Lessons learned
-* Mentor Notes
+1. **Lab Name**
+2. **Category**
+3. **Objective / Problem**
+4. **Approach** — Recon / Enumeration / Request Manipulation / Validation as applicable
+5. **Vulnerability**
+6. **Impact**
+7. **Remediation**
+8. **Tools**
+9. **Status**
 
-The goal is not simply to complete labs, but to understand **why a vulnerability exists, how it can be identified, how it can be exploited, and how it should be remediated**.
+Not every lab requires every subsection. The framework is a **thinking structure**, not a rigid checklist.
+
+### Core Pentesting Thinking Framework
+
+```text
+Problem / Objective
+        ↓
+Recon / Enumeration
+        ↓
+Identify Attack Surface
+        ↓
+Test Input / Request
+        ↓
+Request Manipulation
+        ↓
+Validate Vulnerability
+        ↓
+Determine Impact
+        ↓
+Document Finding
+        ↓
+Recommend Remediation
+```
+
+This repository separates **lab evidence** from **living methodology**. Lab write-ups document what was done; the `methodology/` directory captures reusable techniques, patterns, and lessons learned across the learning journey.
+
+The goal is not simply to complete labs, but to understand **why a vulnerability exists, how it can be identified, how it can be exploited safely, what impact it has, and how it should be remediated**.
 
 ---
 
@@ -329,7 +364,7 @@ The goal is not simply to complete labs, but to understand **why a vulnerability
 My current career transition path:
 
 ```text
-IT Infrastructure Engineer
+IT Infrastructure
           │
           ▼
 Offensive Security Learning
@@ -341,7 +376,7 @@ Web Application Pentesting
 HTB Academy
           │
           ▼
-CPTS
+CPTS — Certified
           │
           ▼
 Junior Penetration Tester
