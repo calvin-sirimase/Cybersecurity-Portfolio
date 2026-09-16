@@ -70,8 +70,8 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 
 | Topic | Status |
 | -------------------------------- | ----------- |
-| ✅ Authentication | Practicing |
-| 🔄 Access Control | In Progress |
+| ✅ Authentication | Completed |
+| ✅ Access Control | Completed |
 | 🔄 CSRF | In Progress |
 | ⏳ SQL Injection | Planned |
 | ⏳ File Upload | Planned |
@@ -161,7 +161,7 @@ Additional write-ups will be added as new PortSwigger labs and security topics a
 
 # 📈 Skills Development
 
-| Skill | Current Focus |
+| Skill | Development Level |
 | -------------- | ------------- |
 | Burp Suite | █████████░░ |
 | HTTP Analysis | █████████░░ |
@@ -175,7 +175,7 @@ Additional write-ups will be added as new PortSwigger labs and security topics a
 | SSRF | ░░░░░░░░░░░ |
 | API Security | ░░░░░░░░░░░ |
 
-> Skill indicators represent my current learning focus and are continuously updated as I complete additional hands-on work.
+> Skill indicators represent my current learning/development depth and are continuously updated as I complete additional hands-on work. They are not lab-completion percentages.
 
 ---
 
@@ -247,7 +247,7 @@ OSCP
 # 📂 Repository Structure
 
 ```text
-offensive-security-portfolio
+Cybersecurity-Pentester-Portfolio
 │
 ├── 01. TryHackMe-THM
 │
