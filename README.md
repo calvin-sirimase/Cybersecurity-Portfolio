@@ -39,8 +39,8 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 
 * ✅ TryHackMe — Junior Penetration Tester Path
 * 🔄 PortSwigger Web Security Academy
-* 🔐 Authentication Testing
-* 🔐 Access Control Testing
+* 🔐 Authentication Testing — 10 labs documented
+* 🔐 Access Control Testing — 13 labs documented
 * 🌐 Web Application Security
 * 📨 HTTP Request & Response Analysis
 * 🔎 Enumeration Methodology
@@ -52,31 +52,31 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 
 # 📊 Portfolio Status
 
-| Category               | Status                           |
+| Category | Status |
 | ---------------------- | -------------------------------- |
-| 🧪 Hands-on Labs       | Actively Growing                 |
-| 📝 Technical Write-ups | Actively Growing                 |
-| 🌐 Current Focus       | Web Application Security         |
-| 🧰 Primary Platform    | PortSwigger Web Security Academy |
-| 🛡️ Completed Platform | TryHackMe                        |
-| 📚 Next Platform       | HTB Academy                      |
-| 🎯 Certification Goal  | CPTS                             |
-| 💼 Career Goal         | Junior Penetration Tester        |
+| 🧪 Hands-on Labs | Actively Growing |
+| 📝 Technical Write-ups | Actively Growing |
+| 🌐 Current Focus | Web Application Security |
+| 🧰 Primary Platform | PortSwigger Web Security Academy |
+| 🛡️ Completed Platform | TryHackMe |
+| 📚 Next Platform | HTB Academy |
+| 🎯 Certification Goal | CPTS |
+| 💼 Career Goal | Junior Penetration Tester |
 
 ---
 
 # 🎯 Current Learning Focus
 
-| Topic                            | Status      |
+| Topic | Status |
 | -------------------------------- | ----------- |
-| ✅ Authentication                 | Practicing  |
-| 🔄 Access Control                | In Progress |
-| ⏳ SQL Injection                  | Planned     |
-| ⏳ File Upload                    | Planned     |
-| ⏳ SSRF                           | Planned     |
-| ⏳ XXE                            | Planned     |
-| ⏳ Business Logic Vulnerabilities | Planned     |
-| ⏳ API Security                   | Planned     |
+| ✅ Authentication | Practicing |
+| 🔄 Access Control | In Progress |
+| ⏳ SQL Injection | Planned |
+| ⏳ File Upload | Planned |
+| ⏳ SSRF | Planned |
+| ⏳ XXE | Planned |
+| ⏳ Business Logic Vulnerabilities | Planned |
+| ⏳ API Security | Planned |
 
 The current focus is on understanding **how vulnerabilities work, how to identify them, how to exploit them safely, and how to document their security impact**.
 
@@ -86,14 +86,32 @@ The current focus is on understanding **how vulnerabilities work, how to identif
 
 ## 🔐 Authentication
 
-* ✅ Username Enumeration via Different Responses
-* ✅ Username Enumeration via Subtly Different Responses
+* ✅ Offline Password Cracking
+* ✅ Brute-forcing a Stay-Logged-In Cookie
 * ✅ Username Enumeration via Response Timing
-* ✅ Broken Brute-force Protection
-* ✅ 2FA Simple Bypass
 * ✅ 2FA Broken Logic
-* ✅ Lab: Brute-forcing a stay-logged-in cookie
-* ✅ Lab: Offline password cracking
+* ✅ Broken Brute-force Protection, IP Block
+* ✅ Password Reset Poisoning via Middleware
+* ✅ Username Enumeration via Subtly Different Responses
+* ✅ Password Brute-force via Password Change
+* ✅ Password Reset Broken Logic
+* ✅ Username Enumeration via Account Lock
+
+## 🔐 Access Control
+
+* ✅ Unprotected Admin Functionality
+* ✅ Unprotected Admin Functionality with Unpredictable URL
+* ✅ User Role Controlled by Request Parameter
+* ✅ User Role Can Be Modified in User Profile
+* ✅ User ID Controlled by Request Parameter
+* ✅ User ID Controlled by Request Parameter with Unpredictable User IDs
+* ✅ User ID Controlled by Request Parameter with Data Leakage in Redirect
+* ✅ User ID Controlled by Request Parameter with Password Disclosure
+* ✅ Insecure Direct Object References
+* ✅ URL-based Access Control Can Be Circumvented
+* ✅ Method-based Access Control Can Be Circumvented
+* ✅ Multi-step Process with No Access Control on One Step
+* ✅ Referer-based Access Control
 
 Additional write-ups will be added as new PortSwigger labs and security topics are completed.
 
@@ -147,18 +165,18 @@ Additional write-ups will be added as new PortSwigger labs and security topics a
 
 # 📈 Skills Development
 
-| Skill          | Current Focus |
+| Skill | Current Focus |
 | -------------- | ------------- |
-| Burp Suite     | █████████░░   |
-| HTTP Analysis  | █████████░░   |
-| Authentication | █████████░░   |
-| Enumeration    | ████████░░░   |
-| Web Security   | ███████░░░░   |
-| Access Control | ████░░░░░░░   |
-| SQL Injection  | ██░░░░░░░░░   |
-| XSS            | ██░░░░░░░░░   |
-| SSRF           | ░░░░░░░░░░░   |
-| API Security   | ░░░░░░░░░░░   |
+| Burp Suite | █████████░░ |
+| HTTP Analysis | █████████░░ |
+| Authentication | █████████░░ |
+| Enumeration | ████████░░░ |
+| Web Security | ████████░░░ |
+| Access Control | ████████░░░ |
+| SQL Injection | ██░░░░░░░░░ |
+| XSS | ██░░░░░░░░░ |
+| SSRF | ░░░░░░░░░░░ |
+| API Security | ░░░░░░░░░░░ |
 
 > Skill indicators represent my current learning focus and are continuously updated as I complete additional hands-on work.
 
@@ -234,15 +252,16 @@ offensive-security-portfolio
 ├── 01. TryHackMe-THM
 │
 ├── 02. PortSwigger-Academy
-│      ├── Authentication
-│      ├── Access-Control
-│      ├── SQL-Injection
-│      ├── XSS
-│      ├── File-Upload
-│      ├── SSRF
-│      ├── XXE
-│      ├── Business-Logic
-│      ├── API-Security
+│      ├── 01. Authentication-vulnerabilities
+│      ├── 02. Access-control
+│      ├── 03. CSRF
+│      ├── 04. SQL-Injection
+│      ├── 05. XSS
+│      ├── 06. File-Upload
+│      ├── 07. SSRF
+│      ├── 08. XXE
+│      ├── 09. Business-Logic
+│      ├── 10. API-Security
 │      └── ...
 │
 ├── 03. HTB-Academy
@@ -258,24 +277,24 @@ offensive-security-portfolio
 
 # 🧰 Tools
 
-| Category              | Tools                 |
+| Category | Tools |
 | --------------------- | --------------------- |
-| Web Proxy             | Burp Suite            |
-| Network Scanning      | Nmap                  |
-| Directory Enumeration | Gobuster, FFUF        |
-| Network Analysis      | Wireshark             |
-| Exploitation          | Metasploit — Learning |
-| Active Directory      | BloodHound — Learning |
-| Operating Systems     | Kali Linux, Windows   |
+| Web Proxy | Burp Suite |
+| Network Scanning | Nmap |
+| Directory Enumeration | Gobuster, FFUF |
+| Network Analysis | Wireshark |
+| Exploitation | Metasploit — Learning |
+| Active Directory | BloodHound — Learning |
+| Operating Systems | Kali Linux, Windows |
 
 ---
 
 # 🏆 Certification Roadmap
 
-| Certification | Status            |
+| Certification | Status |
 | ------------- | ----------------- |
-| CPTS          | 🎯 Current Goal   |
-| OSCP          | 🔭 Long-term Goal |
+| CPTS | 🎯 Current Goal |
+| OSCP | 🔭 Long-term Goal |
 
 The current priority is to build practical penetration testing capability before pursuing advanced certifications.
 
