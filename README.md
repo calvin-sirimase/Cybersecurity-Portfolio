@@ -5,9 +5,9 @@
 <p align="center">
 <img src="https://img.shields.io/badge/Target-Junior%20Pentester-red?style=for-the-badge">
 <img src="https://img.shields.io/badge/Focus-Web%20%26%20Infrastructure%20Security-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/TryHackMe-Completed-success?style=for-the-badge">
+<img src="https://img.shields.io/badge/TryHackMe-In%20Progress-orange?style=for-the-badge">
 <img src="https://img.shields.io/badge/PortSwigger-In%20Progress-orange?style=for-the-badge">
-<img src="https://img.shields.io/badge/HTB%20Academy-In%20Progress-informational?style=for-the-badge">
+<img src="https://img.shields.io/badge/HTB%20Academy-Planned-informational?style=for-the-badge">
 <img src="https://img.shields.io/badge/CPTS-Planned-informational?style=for-the-badge">
 <img src="https://img.shields.io/badge/Status-Actively%20Learning-brightgreen?style=for-the-badge">
 </p>
@@ -28,7 +28,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 
 # 🚀 Portfolio Highlights
 
-* ✅ TryHackMe — Junior Penetration Tester Path
+* 🔄 TryHackMe — Junior Penetration Tester Path
 * 🔄 PortSwigger Web Security Academy
 * 🔐 Authentication Testing — 10 labs documented
 * 🔐 Access Control Testing — 13 labs documented
@@ -50,7 +50,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 | 📝 Technical Write-ups | Actively Growing |
 | 🌐 Current Focus | Web Application Security |
 | 🧰 Primary Platform | PortSwigger Web Security Academy |
-| 🛡️ Completed Platform | TryHackMe |
+| 🛡️ Current Platform | TryHackMe |
 | 📚 Next Platform | HTB Academy |
 | 🎯 Certification Target | CPTS — Not Yet Obtained |
 | 💼 Career Goal | Junior Penetration Tester |
@@ -257,15 +257,13 @@ Cybersecurity-Pentester-Portfolio
 │
 ├── 03. HTB-Academy
 │
-├── 04. methodology
-│      ├── reconnaissance.md
-│      ├── enumeration.md
-│      ├── web-pentesting.md
-│      ├── linux-privilege-escalation.md
-│      └── reporting.md
+├── 04. Methodology
+│      ├── 01. Reconnaissance.md
+│      ├── 02. Enumeration.md
+│      ├── 03. Web-Pentesting.md
+│      ├── 04. Linux-Privilege-Escalation.md
+│      └── 05. Reporting.md
 │
-├── Cheatsheets
-├── Notes
 └── README.md
 ```
 
@@ -336,7 +334,7 @@ Document Finding
 Recommend Remediation
 ```
 
-This repository separates **lab evidence** from **living methodology**. Lab write-ups document what was done; the `04. methodology/` directory captures reusable techniques, patterns, and lessons learned across the learning journey.
+This repository separates **lab evidence** from **living methodology**. Lab write-ups document what was done; the `04. Methodology/` directory captures reusable techniques, patterns, and lessons learned across the learning journey.
 
 The goal is not simply to complete labs, but to understand **why a vulnerability exists, how it can be identified, how it can be exploited safely, what impact it has, and how it should be remediated**.
 
