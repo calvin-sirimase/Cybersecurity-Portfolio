@@ -63,11 +63,11 @@ Each room is documented as a mini penetration test engagement, including reconna
 
 | Status | Phase | Documentation |
 |:------:|---------|---------------|
-| ✅ | Enumeration | `Guided-Pentest-Infrastructure/Enumeration.md` |
-| ✅ | Vulnerability Analysis | `Guided-Pentest-Infrastructure/Vulnerability-Analysis.md` |
-| ✅ | Initial Access | `Guided-Pentest-Infrastructure/Initial-Access.md` |
-| ✅ | Post Exploitation | `Guided-Pentest-Infrastructure/Post-Exploitation.md` |
-| ✅ | Reporting | `Guided-Pentest-Infrastructure/Reporting.md` |
+| ✅ | Enumeration | `Guided-Pentest-Infrastructure/01. Enumeration.md` |
+| ✅ | Vulnerability Analysis | `Guided-Pentest-Infrastructure/02. Vulnerability Analysis.md` |
+| ✅ | Initial Access | `Guided-Pentest-Infrastructure/03. Initial Access.md` |
+| ✅ | Post Exploitation | `Guided-Pentest-Infrastructure/04. Post-Exploitation.md` |
+| ✅ | Reporting | `Guided-Pentest-Infrastructure/05. Reporting.md` |
 
 ---
 
@@ -92,11 +92,13 @@ Penetration-Testing-Foundations
 ├── README.md
 │
 ├── Guided-Pentest-Infrastructure/
-│   ├── Enumeration.md
-│   ├── Vulnerability-Analysis.md
-│   ├── Initial-Access.md
-│   ├── Post-Exploitation.md
-│   └── Reporting.md
+│   ├── 01. Enumeration.md
+│   ├── 02. Vulnerability Analysis.md
+│   ├── 03. Initial Access.md
+│   ├── 04. Post-Exploitation.md
+│   ├── 05. Reporting.md
+│   ├── screenshots/
+│   └── README.md
 │
 ├── 01-Reconnaissance-and-Enumeration.md
 ├── 02-Task-3-Insecure-Direct-Object-Reference-IDOR.md
@@ -219,7 +221,7 @@ No testing was performed against unauthorized systems.
 ```text
 Penetration Testing Foundations
 
-██████████████████████████████████████░░░░░░░░ 71%
+██████████░░░░░░░░░░░░░░░░░░░░ 33%
 
 ✔ Guided Pentest: Web
 
