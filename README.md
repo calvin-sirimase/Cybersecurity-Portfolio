@@ -32,7 +32,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 * 🔄 PortSwigger Web Security Academy
 * 🔐 Authentication Testing — 10 labs documented
 * 🔐 Access Control Testing — 13 labs documented
-* 🔄 CSRF Testing — In Progress
+* 🛡️ CSRF Testing — 1 lab solved
 * 🌐 Web Application Security
 * 📨 HTTP Request & Response Analysis
 * 🔎 Reconnaissance & Enumeration Methodology
@@ -63,7 +63,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 | -------------------------------- | ----------- |
 | ✅ Authentication | Completed |
 | ✅ Access Control | Completed |
-| 🔄 CSRF | In Progress |
+| 🔄 CSRF | In Progress — 1 lab solved |
 | ⏳ SQL Injection | Planned |
 | ⏳ File Upload | Planned |
 | ⏳ SSRF | Planned |
@@ -108,7 +108,8 @@ The current focus is on understanding **how vulnerabilities work, how to identif
 
 ## 🛡️ CSRF
 
-* 🔄 CSRF — In Progress
+* ✅ [CSRF vulnerability with no defenses](./02.%20PortSwigger-Academy/03.%20CSRF/01.%20CSRF%20vulnerability%20with%20no%20defenses.md)
+* 🎯 Next: CSRF where token validation depends on token being present
 * 🎯 Focus: CSRF token validation, request method validation, SameSite bypasses, and Referer validation
 
 Additional write-ups will be added as new PortSwigger labs and security topics are completed.
@@ -160,7 +161,7 @@ Additional write-ups will be added as new PortSwigger labs and security topics a
 | Enumeration | ████████░░░ |
 | Web Security | ████████░░░ |
 | Access Control | ████████░░░ |
-| CSRF | ████░░░░░░░ |
+| CSRF | █████░░░░░░ |
 | SQL Injection | ██░░░░░░░░░ |
 | XSS | ██░░░░░░░░░ |
 | SSRF | ░░░░░░░░░░░ |
