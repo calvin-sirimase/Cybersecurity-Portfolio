@@ -4,7 +4,7 @@ PortSwigger Web Security Academy — Cross-Site Request Forgery (CSRF)
 
 ## Progress
 
-- ✅ **3 labs solved**
+- ✅ **4 labs solved**
 - 🎯 Goal: Complete the CSRF labs and document each lab consistently.
 
 ## Completed Labs
@@ -12,6 +12,7 @@ PortSwigger Web Security Academy — Cross-Site Request Forgery (CSRF)
 1. [CSRF vulnerability with no defenses](./01.%20CSRF%20vulnerability%20with%20no%20defenses.md) — **Solved ✅**
 2. [CSRF where token validation depends on request method](./02.%20CSRF%20where%20token%20validation%20depends%20on%20request%20method.md) — **Solved ✅**
 3. [CSRF where token validation depends on token being present](./03.%20CSRF%20where%20token%20validation%20depends%20on%20token%20being%20present.md) — **Solved ✅**
+4. [CSRF where token is not tied to user session](./04.%20CSRF%20where%20token%20is%20not%20tied%20to%20user%20session.md) — **Solved ✅**
 
 ## Learning Focus
 
@@ -21,14 +22,15 @@ PortSwigger Web Security Academy — Cross-Site Request Forgery (CSRF)
 - Token omission bypass
 - HTTP method manipulation
 - Token/session binding
+- Cross-session token reuse
 - SameSite cookie bypasses
 - Referer validation
 
 ## Current Next Lab
 
-**CSRF token is not tied to the user's session**
+**CSRF token is duplicated in cookie**
 
-The next focus is testing whether a CSRF token can be reused across different authenticated sessions or users.
+The next focus is understanding the double-submit cookie pattern and testing whether the relationship between the CSRF token parameter and cookie can be manipulated.
 
 ## Progress Summary
 
@@ -37,6 +39,7 @@ The next focus is testing whether a CSRF token can be reused across different au
 | 01 | CSRF vulnerability with no defenses | ✅ Solved |
 | 02 | CSRF where token validation depends on request method | ✅ Solved |
 | 03 | CSRF where token validation depends on token being present | ✅ Solved |
-| 04 | CSRF token is not tied to the user's session | 🎯 Next |
+| 04 | CSRF where token is not tied to user session | ✅ Solved |
+| 05 | CSRF token is duplicated in cookie | 🎯 Next |
 
 Additional write-ups will be added as new PortSwigger labs are completed.
