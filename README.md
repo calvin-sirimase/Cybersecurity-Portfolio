@@ -32,7 +32,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 * 🔄 PortSwigger Web Security Academy
 * 🔐 Authentication Testing — 10 labs documented
 * 🔐 Access Control Testing — 13 labs documented
-* 🛡️ CSRF Testing — 3 labs solved
+* 🛡️ CSRF Testing — 4 labs solved
 * 🌐 Web Application Security
 * 📨 HTTP Request & Response Analysis
 * 🔎 Reconnaissance & Enumeration Methodology
@@ -63,7 +63,7 @@ This repository serves as my **Offensive Security Portfolio**, documenting my le
 | -------------------------------- | ----------- |
 | ✅ Authentication | Completed |
 | ✅ Access Control | Completed |
-| 🔄 CSRF | In Progress — 3 labs solved |
+| 🔄 CSRF | In Progress — 4 labs solved |
 | ⏳ SQL Injection | Planned |
 | ⏳ File Upload | Planned |
 | ⏳ SSRF | Planned |
@@ -111,8 +111,9 @@ The current focus is on understanding **how vulnerabilities work, how to identif
 * ✅ [CSRF vulnerability with no defenses](./02.%20PortSwigger-Academy/03.%20CSRF/01.%20CSRF%20vulnerability%20with%20no%20defenses.md)
 * ✅ [CSRF where token validation depends on request method](./02.%20PortSwigger-Academy/03.%20CSRF/02.%20CSRF%20where%20token%20validation%20depends%20on%20request%20method.md)
 * ✅ [CSRF where token validation depends on token being present](./02.%20PortSwigger-Academy/03.%20CSRF/03.%20CSRF%20where%20token%20validation%20depends%20on%20token%20being%20present.md)
-* 🎯 Next: CSRF token is not tied to the user's session
-* 🎯 Focus: CSRF token validation, token omission, token/session binding, SameSite bypasses, and Referer validation
+* ✅ [CSRF where token is not tied to user session](./02.%20PortSwigger-Academy/03.%20CSRF/04.%20CSRF%20where%20token%20is%20not%20tied%20to%20user%20session.md)
+* 🎯 Next: CSRF token is duplicated in cookie
+* 🎯 Focus: CSRF token validation, token omission, token/session binding, cross-session token reuse, SameSite bypasses, and Referer validation
 
 Additional write-ups will be added as new PortSwigger labs and security topics are completed.
 
@@ -163,7 +164,7 @@ Additional write-ups will be added as new PortSwigger labs and security topics a
 | Enumeration | ████████░░░ |
 | Web Security | ████████░░░ |
 | Access Control | ████████░░░ |
-| CSRF | ███████░░░░ |
+| CSRF | ████████░░░ |
 | SQL Injection | ██░░░░░░░░░ |
 | XSS | ██░░░░░░░░░ |
 | SSRF | ░░░░░░░░░░░ |
